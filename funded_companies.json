@@ -1,5 +1,15 @@
 [
   {
+    "company": "Embo",
+    "domain": "embo.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$110M",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2lqQlhlRHFGbHdncGpUY1dpaGZtMmNWQlhiT2hrWFF6WXEyd252NVVaOVJaejc2WHJ4c3RIVVJDWHFrT1ZsaWpKX3R0S1liRkZoWjcyQkdjQUcyck9CcDZxSzV5MmNBc2VIX2I5cnFzY2pCckZQZ1UwRTRYN0luNGtDb0lqeXdwaWxWMXhJYlRhaXM3RU8xTnVFUWJIRmJXSmhERkp2d1RPNzZxQV9BM25CSG9LZGc?oc=5"
+    }
+  },
+  {
     "company": "First Person Labs",
     "domain": "fpl.company",
     "funding": {
@@ -247,16 +257,6 @@
       "amount": "",
       "date": "2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMjd4YU5pZTU3Q2tPUkFnZks0dW1lV1ZXS1haYnRvRERKWFlDU0xfdnd2TjR1MjFjQ25McXZROXZGYnduZzVCRTZoTkxrcEFWRjZWLVBtc1QyOTk0Rzg1cmRPc1RMSlo4WVR4U1FNRWZmbEJPUjVuOTZnUXhQX0QwbUF1ZXQ5ci1DM0hjZkQ2NA?oc=5"
-    }
-  },
-  {
-    "company": "Embo",
-    "domain": "embo.com",
-    "funding": {
-      "round": "Seed",
-      "amount": "$110M",
-      "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkFqZXhjUTZBMkEzZUlOU21vbEJQeWxtOTByeG11NlQ5RkExSnpZcXFYbmlxVE9nbVAtZFdYNzVENS1KNW5CRWRuTlJlQks5VjN5dURtN3FWT2h5SlIwMnVOak14clF2TTNMLXdSMnlkOGJQaE9PUExYbmdjN2xIdUMxdm1NWWNQTVN3NHdGX2pycmpuZlVpVm1fajZwa1Zncmc?oc=5"
     }
   },
   {
