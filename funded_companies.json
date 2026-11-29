@@ -1,5 +1,25 @@
 [
   {
+    "company": "Verra",
+    "domain": "verra.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$5M",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmo2X01KbkhObnZlakxmRElTZ1ZJVlZ6NlliWmxkSmFzMmpBZHBjY2JvNGhoY3pvMGQwb2pCZEZTLTJIRHRKWUlBakNIbzFOQ1pOdW9UOXpBcTN1d3JHX1dMeDFha1ZQUlU3TVJUQXp3cF9WeEVqaDUzZlpia0VwcjNIWG41YWtJS2N5YU9GUE52V0plZ0wtXzNDLWpwNUhp?oc=5"
+    }
+  },
+  {
+    "company": "Trella",
+    "domain": "trella.app",
+    "funding": {
+      "round": "Series C",
+      "amount": "",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ21CWFZrOTZUTlozQ2tWazRFTGxSNzhuX05qXzRfanVTZG5Mc0ZwdFlRVjZ4a2NHS2Q2X0dueUt3Q3pENS1vNUNZUXltSGI3WmdtTzF5RU5ndElNSFh1Wi0xOEpvaDM1T1VSSkZVXzFCRC16SDhWNDBRYUR5RDdiMjQwejY0a21iY0pVLWZwVmFPamVRVjUwR3BUQ0JKOHNRaTk1T0RKNzhnbGltU3MzbjZn?oc=5"
+    }
+  },
+  {
     "company": "Embo",
     "domain": "embo.com",
     "funding": {
@@ -17,16 +37,6 @@
       "amount": "$10M",
       "date": "2026-11-26",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51LVViWWZLaGdZVlplUzV3bm1aRHVRcTV2QnRXenVhRTZ1LTc3c0k4RHJiRmFoQWdGTmtidXNBNDBpWmtpdk5MNmRxYy11QWh0SWJB?oc=5"
-    }
-  },
-  {
-    "company": "Verra",
-    "domain": "verra.com",
-    "funding": {
-      "round": "Seed",
-      "amount": "$5M",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkhrNmRWdHp0MTE2bUd4U2JFMzlzbmJXc01xa1VxeTlqcFBkRVNUNG5FcjEtbkR2UU9aVF9PNlowSmdoVEdkakgwSHQtRGtqMzZmX2duQWFLS1dGOU1ra1lZdHpGQkNsNDJtZzFNVlB2TzBuSWwyT0J5U2RMMWpPQ19FUk5VZm50dVZsVGdTSUdPbTBndERaTGpnX191VTVI?oc=5"
     }
   },
   {
