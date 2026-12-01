@@ -1,5 +1,55 @@
 [
   {
+    "company": "Vuon",
+    "domain": "vuon.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$10M",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHdzYlQ0UmNyMGQ5UE80STRGRDJjbUhhUWl5X2o3blVvazBabUVzeW9yTlNCNG5jTmFqYjlXT21wYnVlc1RCQ192T19Dc1cxaWpzNXI1Tlg0TkxzTDRnbXBqX2otRndrY2ttOFZ5XzBMZXBIYWktZ2VPbkVocV82QXlKLWJGQQ?oc=5"
+    }
+  },
+  {
+    "company": "Alike",
+    "domain": "alike.dev",
+    "funding": {
+      "round": "",
+      "amount": "$5.5M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLWxiakF4TVJldGJNYkhYZzFETTVOV21ud2I5MmVydlhuNk12bDJaV1pjLV8yU0oxbjY4aGI3YXpUOTBKbkI3MmtsVXN4UUpEYkdxV1NzMGdCMVd4b1l6YTNmQTcxRmR4WGlOaXdpazRfQ29EdllSVmhJaHczbXRHcE1jSDAyOWhPajhxWlpEY2JId1RuSVFrS1BBYWNtTXMzVnhWX21uM3Q3SFRHT1d3OWNveFdpNEl6U0xSMmJiVDNFTHhCZml3YlZvQXVTZw?oc=5"
+    }
+  },
+  {
+    "company": "Ripik.ai",
+    "domain": "ripik.ai",
+    "funding": {
+      "round": "Series B",
+      "amount": "$14M",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0VHMmh0NzhyYjBSTkUzaFRWWVM4OTRJOGtteTlXd0ZuMkxEenBvNUFidC04TGU4emN3TFFaUmoyRmRTbkNhbXBjOG1JTTlieW5LNmNRQTFqRF9pRDZURlgwTFR0b1EzQTFBQWV6SDZTazVMclRKZThlUVVIaXZyd1FnSzREelEza3RHalA3aXBabTBoRFVKZjNSSWtjZ1BO?oc=5"
+    }
+  },
+  {
+    "company": "Hardshell",
+    "domain": "hardshell.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$5M",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFBFTWFjTjNWYTIza2VxNjNVanZyQXIzZk40ZnFJZWNmM04xbGszTEozYUd3R09mLVRFVnl3RzY5YXJTRGE4Znpkb19tS1ZpUFVWOXRtVnh4LU1yN2dsYUk1VWh1djk4cXM3N0V1RGljVTQ3bzh3RWdsRHl3ME50QldaRHVwYTZsWUladlk1Q3dvNGhEUzZxSUZibHhyVXEyRXZJWlpXcVV1cTBwLU9pX0xwVQ?oc=5"
+    }
+  },
+  {
+    "company": "Dots",
+    "domain": "usedots.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$7M",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1NDVllDODRPd0cyekNKaDRLcG42LTdlNFE3cTFiT285cDMzMk1uN01SVHY3QkRxc0RpeGJPb283R2VicmR5WWNFdHE4OVlKMkJZMnRxYXNPYXFXeHVtSHY3ZmVtVm1NWFY3Wk9JZ1BLRkkzYnpkSldQbXNFUVVCZEc5N0ZacVVZMUhCdWwzVQ?oc=5"
+    }
+  },
+  {
     "company": "Verra",
     "domain": "verra.com",
     "funding": {
