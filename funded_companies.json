@@ -1,5 +1,135 @@
 [
   {
+    "company": "KERNEL",
+    "domain": "onkernel.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$60M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVdoc3I1RWdlTU9Tak5kZ2d3bmo1a3ZDS3VvbV9zdW5ZV3RDbk02ZDAwczFaVkozeXNWeUlvSUJfOTNtdUVZR2RzdElkNDNZc2NnTjVUaXhhUk1yT3QtRDVaWEJKQUdTTDR4dzU5M2Vta2FERFBXa0pyYkxBOFVEYTA2OVRsaHZ2SFNCTDc0RnI2Tm92azNneXd3Zw?oc=5"
+    }
+  },
+  {
+    "company": "Petual",
+    "domain": "petual.ai",
+    "funding": {
+      "round": "Series A",
+      "amount": "$25M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFlpQ01zbW9NRXF4YVUxMzkxb1FpOW1uWlJ0QlN0VHRjQzFMMFlLeXhxRGdBQU9KUFQ5Z01HNHBEelFrdGk4LS1ESGJ2bHBXai1RTTFNLXRYWVN2dDBaRDl4UDFDMDVka0ZQT0ItQl9DQ19mRm9PTFo3QklVQ1JQcG5TYzE?oc=5"
+    }
+  },
+  {
+    "company": "Exclusive / AI browser startup Kernel",
+    "domain": "onkernel.com",
+    "funding": {
+      "round": "",
+      "amount": "$60M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWR4UmluN29GTFU1ZHVneEZJQzgycFZQVnBFZHI0Qms1ZUlVcEZ5Q2szRnY4TnQwdkFNdktMVTQ0R2FMM2YyMWZYc1NTOGI2eklvSnMxMEVmVFZHQVpTMUFyRHZXUEk3RnI5WUl1blFtSlFBM0VHSWpxWlBBcy1HaDBYZVEzQQ?oc=5"
+    }
+  },
+  {
+    "company": "Caelus Space",
+    "domain": "caelus.space",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$3M",
+      "date": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnVqRnJKUFV4RlRFVWRUMkE5c243cjdsdDJYVWowOWE5NnkxMHVGSTZHWlhRZ1ZlWmpmNXBETDBQY3dxRHlmYlpseFRlbFRhc0xGR1p3TWx6aFh2WXJPTUtPbGx5VjZmR19tRDZ2R3RtX3BLbHJOeEM1amF6cUNBMEdrckZKb3BMQ2ZSUThRVnBVVDh6U3lOaDF2WWR2Q2VWZ0JNalVqdHFJeFJkUFN6aUhaZ2J4MU5BTDR2R3VpSQ?oc=5"
+    }
+  },
+  {
+    "company": "Soket AI",
+    "domain": "soket.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$27M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTdXZElfLV8xeDdtU2VOdlZwSVYzRnZ1SU51aE5RNThYVVJxOVgxS0lpWmc5N0JqUTlpd1dJb1huZHJxTDlVUk1TMUhONlNnTlM2S2FtLVh0MkFUdTY5M0hBMEVQY205R293TmFhSDI2MzVyUC1QZXZHbF9ObUZ6NHd2MnhBY3pfeEtvbng2RjZFWGtzdnlCRHRoLUM?oc=5"
+    }
+  },
+  {
+    "company": "Veridox",
+    "domain": "veridox.ai",
+    "funding": {
+      "round": "",
+      "amount": "$6.5M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVGl2TlBsYWhuZmlfOHJlMW5NTmU3OW9QOTBId3pHWXJ4bkJlTGFPbF9VQ29rdWRqNm5ZRDJIUjAzaFh2eEg1VHR6bjBqVG9ReTdQelhyeElFMnpNRUtQOUxlRF95VzBBM0dLaldzbVVlaGg2YjRjSjF3U1FaWTdudDZJY1lOOUJfeThzYlp6YjJKbUZENHA1YTlHMA?oc=5"
+    }
+  },
+  {
+    "company": "This startup",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$35M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFJNaWZybU5HdG12WThyekREWVdMcWZrUncwQ3ZmeUJMQThxZ2lHTWVLRU9EQkxDWjdUaW0zVTdwdTNpLU1RczQ1RkNPWEtDU0MwYVVpZ2w2WDNieU9halJfMHB3NUY5QVdZcGNqbGtrLWJQaXZ5Ny1sX3Y4MXBlLUk4R012Q0hEN0lZdklB?oc=5"
+    }
+  },
+  {
+    "company": "Cenotian",
+    "domain": "cenotian.com",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$48M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXM4aUdzLUVoOF9Pdl91U2JNNkFrbGFWelpTUUVZOHpybjliQkMwOTFQTk5rcGRnMm85N2Y5dWFhVDh3Um9mV01iRmVXNHhlY0tFc1ZMbFQ2UEptMHJQOW9yZjlueVFuYXBpV19ZVFdZdjNnamtXN3VvUUZZYlFvVGhLX3VvUVJSbnl6ZHBGY1dLZFEyNGR1eV92djJUWVR1a2hZajBiOXFGNVlXNTBz?oc=5"
+    }
+  },
+  {
+    "company": "Chowdeck",
+    "domain": "chowdeck.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$21M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlRHM09vek0tQlh2RjlEWkxsMmRqTjRvOER0eGZLMUx3Z0dOTlJIVjNHbzBCNk05VlBBQmNNM0F1cDMzLTgzN3NzZnJXUzhXY3VsSHczeDZKY25ic01FMlE0NHU3M3BfdDRHV2Ixc1BYb2RIQjUxX1h2VGRZWkV6TVlWS2xOMUdWTFNKUHRKeE1RLVBYbnlPdzkzR3pyQUk?oc=5"
+    }
+  },
+  {
+    "company": "San Francisco Startup",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$25M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGR4S1ZpSDlXRFpjdnBWck1lSVhPODQ5MDZVVHdFRlg4WUp1RHltY2laZ2t6NkE1eEhYdElHSk5jNFN2WG1CRk1NSGt0eXp1RThNRjRmWjNXNmw0VllTcnhFWVpYODE5c0cxT004OXY1b25xR2FzeHhvS0E1Zl9iWUNoWTcxZVZSQzR2VkR2T080azBCc1ZKSGdIWkgwM0E1RnVaU0w1OFVkQQ?oc=5"
+    }
+  },
+  {
+    "company": "FoodMarble",
+    "domain": "foodmarble.com",
+    "funding": {
+      "round": "",
+      "amount": "$8.9M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUk1zWC1GcXVTZHgwelVFT3pzRlZYWGVtSERLUXpUc2MwQkpPaVVxcFI0YTF5S3R6NE5PVHQ0bDZjbnhvSkNzSTZBeVBuM2RfWWpKaU4zVzBsUkdSWDVXeGNiTnZpeDcwdDNseUhQbnVHaWN1dVQ2em05Q01Nemd2ZUt1dFhZMUcyQTFUdk8zVi1ZLXctVnEwbDZaQmR4NVpCbzU1WUhnRGFERXNEanoxQ3B5OA?oc=5"
+    }
+  },
+  {
+    "company": "Startup",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$100M",
+      "date": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzV3S0tHNndycE53Qnl5RVNCNXJSTzZ1MHV3eVI0cXVmc2xobk82R2JyOGEtWko1Z0ZaNGNSZnM1YjVxZ2wxb09KeWxfZHhOcXJpYm9FREJBSlhkd3BoeC1odjFSVXBkQjhMMWNjcVhOTHFadllib1JxN2RtT1RmeWZHNzdfb28wZW5xb20ydlgzZw?oc=5"
+    }
+  },
+  {
+    "company": "Scry Bio",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$7.4M",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2VVeV96Umx0cFo2RmlTdV9uMWl5TlhEMmtmSWRwdEUycjVaUV9PWnRhOGE1SS04TU9SUmQwVHBPWktiLVM1R2ZId1FOa2theS02V0h1RFczbWF5cktwcnFWV0xHUTd5TV90eVBsbmNCS0dVRXEtRW9ETjlaZEo4ZA?oc=5"
+    }
+  },
+  {
     "company": "Vuon",
     "domain": "vuon.ai",
     "funding": {
