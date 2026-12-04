@@ -1,5 +1,95 @@
 [
   {
+    "company": "Onde",
+    "domain": "planwithonde.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sT2gzTlZlS2VrQjBVU05EWi1sdzRLdHVqcWJvMWZpdnZjYnJMeUxUWDdtTXJpRXlkSzFLNld4bldScFprOV9OLTAxb0swRThvSkRHaEdiT1dyNTBMbW5aTnVmUTR0c09CMFk4czlR0gFzQVVfeXFMUGlNTE5MakdMQUI4WldXa2lPSW5mMk80Y0VBbGhvTURiNGtSZ3AwNUxsb0I3SU9YMGZLQS13SExQRzljUXE3TjBUSXJlUjNkeEFNWDdSY3F5eEw4cVl5aG1UOS1JejludU1WeHJHX1hoSjJoRQ?oc=5"
+    }
+  },
+  {
+    "company": "Augment",
+    "domain": "goaugment.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$100M",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUkweURHZzNWUWtmeHZrLWhiUHpJb3RHdVltTGFsbk5LT2l0S0Z5Y2d1N1VqSS14MUcyMWtkeW9nMXozY2J0TjdjRHlfNWxKWUFNSFVISGRhNUYtSFdEd3Vwd2NQM0ZBYS1lNEU3MzFkemhjcVFRSmJ1dzRVS0RrQWFLdlVob1NPVlhRWmVvTlZGakNyQ2NDYXZ2a1NZcnJWMmc?oc=5"
+    }
+  },
+  {
+    "company": "TOONIQ",
+    "domain": "",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGRQSXNnakR1UTMxcnMwWVFhX2c2ZDZmZEdOWnQtTWp4cDJEZ25GNFdFVjJGTmtFajVydDJBNVVtZlVlQmFsWHRNWDBJbDJ2SHQ0YzJHODdsVEl5SVBUcmJoTVN4OHduS0d6VW4tQXE1LWt2c2g4ZzNWX1B4Q1U0R1R1SjBrUVRMaGxzNXFQRVhQZkFMcUJITVYxeFZfd2M?oc=5"
+    }
+  },
+  {
+    "company": "Pangram",
+    "domain": "pangram.com",
+    "funding": {
+      "round": "Series A",
+      "amount": "$50M",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13ZHZuenhwTjQ2ZVB6Rm9qWFFmcTk4bHZZZWprbUJQZlhnNFVmS1ZmLWR0NlZHTEJWWTNlckVrYjBXOHE2TnFFYUpwMXp2V2Q5VEl3?oc=5"
+    }
+  },
+  {
+    "company": "This week: Notbet",
+    "domain": "notbet.com",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$1.3M",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTNJaGwxclJrYU5POXItbVdzbi11cmtHbTFFWWNmTFRDZnhkVVFPbXFCTVowTGhyampsem9FajJjOG0zbWFEbDhKUWkxUVpGZHVwdkV0LVJrTEwycGxMMTdZX0djUWhkV0Jpdk02Z3hEZDJtdEpOTnk2N0tOMkhacDZ3WHV5amtrdHRGUm9qTmhTVlpxWU9ZWQ?oc=5"
+    }
+  },
+  {
+    "company": "Google-backed Gaidly",
+    "domain": "gaidly.com",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWhYRTdVaE5qU2FZdXdNa2hzV2JYTkJPYW91ZUZUTlo5ZThadmxVdkk1ZkprSEhmOUE1alNIdTl1N0pvaThua3d3R1FyQnU5RG9zUTF3cVI4Z19yMDc5bkFOcVl3Z1FjNGp6Mms3ckhydkhHSTRZUTVhYzJneVk3Z1FyaDBRVXhSUjhLYVg4Tl9VcUlyOE80RndPYXJLS09KRExwWGw1bnhkZnVO?oc=5"
+    }
+  },
+  {
+    "company": "JusToken",
+    "domain": "justoken.com",
+    "funding": {
+      "round": "Series A",
+      "amount": "$10M",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwczJ6SU45NDVUN1E2YjBrbDh1UEIwR2NTS29RYTlyZTZJZUZxVktlV3VOV3ljR2tUd1IzRnBpX0RoVkN0bnVfNEJhbEpuZEs2RHJ6RWNaWWZPLTR5SUVremgtSFpkUFFZV3BVX9IBckFVX3lxTE04c3pRYVhkU0pxeklJbTFoVDRqdzBCQUI1aGZxVHA5QlBFa05OSHVFeUdmYzJZSldENldmeGluQzE4eUhUQ05TeGhNNGQ5eEx3VlcxbXhad1lUckQ3aGVoOE1ZcFlaMG9YZ0NKUm9XRG9qQQ?oc=5"
+    }
+  },
+  {
+    "company": "Chowdeck",
+    "domain": "chowdeck.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$21M",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1RTbVFHaVVzaVQyMmh5ZzVMU2pSNGlIamxnMHBuZktSR2FWNVJhazhQYlJrRjJ2ZUtLUFgzNnZJallfYW0waTNxb1hxbU91MzVRSGpIMlVyQWlZbGNxLTk4U1duOUxZUFdoVG1xcFZyTmd4TGtHcHgzOUphZ2UxR3pMZw?oc=5"
+    }
+  },
+  {
+    "company": "Gaurav Munjal\u2019s AI startup Magic reportedly",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$11M",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGl0T3U4dVk0Y3o2SDZhYTNvY0drOXFDaU0tRlU0OWVNNm5LNDN1N295X1BqZkFRVW1fY1d4WVdIQzQ5a2Rxb3pEUU5tZE1QelEyNkJzUUs2RjllNGEyNjYtbXFNMmZqUkFIT3p1eEFhMFJvOU1uOE9MbFVVY0I0RkhtY2ZuYnZrLTdjdF9pU05kcmdmOXJPYXlzTTNtc2JNU29oQmJJZF8wQUtXVkZJ?oc=5"
+    }
+  },
+  {
     "company": "GovAI",
     "domain": "govai.com",
     "funding": {
@@ -197,16 +287,6 @@
       "amount": "$48M",
       "date": "2026-12-01",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXM4aUdzLUVoOF9Pdl91U2JNNkFrbGFWelpTUUVZOHpybjliQkMwOTFQTk5rcGRnMm85N2Y5dWFhVDh3Um9mV01iRmVXNHhlY0tFc1ZMbFQ2UEptMHJQOW9yZjlueVFuYXBpV19ZVFdZdjNnamtXN3VvUUZZYlFvVGhLX3VvUVJSbnl6ZHBGY1dLZFEyNGR1eV92djJUWVR1a2hZajBiOXFGNVlXNTBz?oc=5"
-    }
-  },
-  {
-    "company": "Chowdeck",
-    "domain": "chowdeck.com",
-    "funding": {
-      "round": "Series B",
-      "amount": "$21M",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlRHM09vek0tQlh2RjlEWkxsMmRqTjRvOER0eGZLMUx3Z0dOTlJIVjNHbzBCNk05VlBBQmNNM0F1cDMzLTgzN3NzZnJXUzhXY3VsSHczeDZKY25ic01FMlE0NHU3M3BfdDRHV2Ixc1BYb2RIQjUxX1h2VGRZWkV6TVlWS2xOMUdWTFNKUHRKeE1RLVBYbnlPdzkzR3pyQUk?oc=5"
     }
   },
   {
