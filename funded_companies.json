@@ -1,5 +1,45 @@
 [
   {
+    "company": "Fabric Health",
+    "domain": "fabrichealth.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS0FuX19xYUplSmxOQlpjTFhrcTZXVkVtQ2d6UFRRSXZLZzBzVnY0OWJEUXF2UGJkdnNQTUlDeUxuMXJ0bmxMYUVmUnBNOVJHUlJWY2RWSFJEMVNxc0JsMll4TTNkTTVlSkd1NG9nMXlOVU5zYkdSMG1sWGdDbk5EclkzcWtVdW53Q05sZkJ6Zzk?oc=5"
+    }
+  },
+  {
+    "company": "Count",
+    "domain": "count.co",
+    "funding": {
+      "round": "Seed",
+      "amount": "$6.5M",
+      "date": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX3BPU3ZwQ0J5NFJoLV9JUkQtak84UVJOMTdsZ1I2YmVBOHNnWElvWE9BQWZPN29ocnZzWlZ0VXJiTUtaem1zSVFiU1djOEt4LTYwWjZWOWp1TGJUeXVxWFVsMGpzdlMyZUpqWjhOTjBleTVhel83NUZMVHpVc3l4elNiSzBudWcyMHJQZA?oc=5"
+    }
+  },
+  {
+    "company": "Hangzhou Liang'an",
+    "domain": "pqctech.cn",
+    "funding": {
+      "round": "Series B",
+      "amount": "$15M",
+      "date": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcTlsY1VMcGV6TkJ6OHpFM0tYVDhVNzB6V2JkOEpLX2hnZ01yU1Z2a0dBRnc3NWJyai0zUmdLalk0SEdaR0VCeHFPUkNDbkJJWmhKVjg2aEFHYkpQRkxnSFVOblV6QUQ3cWZfTF9yWDJBUFRJdjhxTWVqMEpSaUxQbkJyZlZ4WjY3N2tVa1F4M0I5aGZ4bXZVeEFlM3ZTZ0NQUlB3VzY1Vno?oc=5"
+    }
+  },
+  {
+    "company": "Gaidly",
+    "domain": "gaidly.com",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTJmOUhtaDZXMWZ5a29mN0JIZWYybzQ2SUZ6dWVYYUVCY1cySVo1UHl6ZVlWX0xVNWtDenpUcVJmOHNWQzFXY3k4c01KMzg1UDY5a01RYXBBMWVkZWctanNWdE1NNzVKSXZHZnd1OFBkNGRlaWlpOWZBLWNoS2V3Mkk4czJWeU4tWlZKYWZqR2JWd1N3UHRPTTJ0ZHJBemVTNFlHblhYVWhTb0NXLXB2aTNudDctMHJKT1hLZHE2VjNCR0NOV3JJ?oc=5"
+    }
+  },
+  {
     "company": "Onde",
     "domain": "planwithonde.com",
     "funding": {
