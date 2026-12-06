@@ -1,5 +1,25 @@
 [
   {
+    "company": "Twilight",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$5.3M",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUhfTHVsTDdYajlOY3MzYUJ1N09GVzh6TTVQbXhYNDFaSWxYaXBkZ2xZSXg3MHllZUJIUXpSVHJlcm5BOU5WV21nTXlsdGZLSlF5d2l4QVZjSjZsWk5ObncwWWw4ZUNkR0tOREkzNmpKUWJFbTBuSGFIRGQ2WUxhT05YOG5WLWJHR1BLSzJPRlNQZ2JZMkcwaVNPdEVhcmVrbTVyNE5R?oc=5"
+    }
+  },
+  {
+    "company": "Funding This Week: Ziina",
+    "domain": "ziina.com",
+    "funding": {
+      "round": "",
+      "amount": "$52M",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zbGFjT18wX18zNkJfdWpzYmw3Uld1QURoT1ZIaG9nX0FBZmFSaWJMWjNJams2OW1mWld5ZXJ2akpXUFpnUTItS3d6RnczMWc2eF9pTmpGWTdFRU00b0k1LTF2ME1kS1NZejhKSGhZZHNaRXZoQTVQbw?oc=5"
+    }
+  },
+  {
     "company": "Fabric Health",
     "domain": "fabrichealth.com",
     "funding": {
