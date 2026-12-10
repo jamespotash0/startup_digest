@@ -5,8 +5,278 @@
     "funding": {
       "round": "",
       "amount": "$20M",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WMEREeVhINTVQWjRraFlWWkk1ZTVYZmhTLUFaRHFNNC1XUy11TTNzWk8wdVJITGhrQm1MSEFmYzJGVzNhdzdWa01sSXBFa0dEenkzS2xqNlJZTkE5bWZEX1VieWhuRm9jaHVGSF9LTjZNbDdlTXM0?oc=5"
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmJhcXVIV1JSb1JmVmc4cU5qY0RDSEZrT0lTazdtbktUNmxvQ0RrSWdwd0ZsWU5ZYnU4a21RcVotWTNkVjladlBidGdwV2RrLTRUdm55WThsaGw3X2E4S2xnTkNJUUNxMjdDN0VHdHd6VGpvQkRhdk9oaWcxak1VZnJSUVRyUTJPUTBrZTNENWp1OEpjVW9ubzlTb29ybngzT1R3X2hVVnZET19mR0t6NG43Umg?oc=5"
+    }
+  },
+  {
+    "company": "AgentPhone",
+    "domain": "agentphone.ai",
+    "funding": {
+      "round": "",
+      "amount": "$4.5M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQQmdjWUpMcGNNTnVrTUF3OVJuNmlMTndmNHFwb1VmN2JMNDV3d0U2SVd6M1ZKdjJsaVo1cXhoblJQT3FOaWdwQmlrMmswWE1HUHZKX3Q2Mk5wTkxuelBFQmpwN3B5b0JYeE5Vc2hSUV9XVGQ5TUZzS0g2cVh0bHM?oc=5"
+    }
+  },
+  {
+    "company": "Agrails",
+    "domain": "agrails.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$3.2M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaHdndGlsN3Fmck5yYVdRQzdWRi1OdERQa2otMkZHSDRKSlpyRTE4V1MteERPMXdwaVlNbk9EM1hPM2l3MWd4b3lGdEYwMDVjVl9IQmI3Skh5VE1zS29TTjN4bG5KWUQtMEc4bk80VldLcm1Gb0k4b2xyZXVjWFpSYjhXdy1zX09PUWZJblUwdS1OSXpKQjktbk5aR1Qtb3NFMTN3VS1QMA?oc=5"
+    }
+  },
+  {
+    "company": "Burger Index",
+    "domain": "burgerindex.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$4M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXZLdEJVbXFRWGc5LUIxclRYZU91UTZ4eGJvRnl1Z1FEZ3hfZEZoWkFaUkNuWHF0NGM0bzNFYU5GcWVubE5GamxHc2dReEZTNGViT2ZOWFVQaDhmX2xBSXZ2LWduT0hXSG9ya1ZjZXd3RnhQcDlfWXZtR1hTSFlJclBkeWpFcmRCTWVmNW1JcFdtSk1LQWRRX0xzT1ZXb05jM2ZtbExoRDhhUQ?oc=5"
+    }
+  },
+  {
+    "company": "Gojiberry",
+    "domain": "gojiberry.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$4M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHhWQlB2VVBjSVNaeGNEMW9LX2RLWTBtajM0M2hkcHk3OWRLWGVkQTRleVZlckpiS1Y2VERudWg2LUozdWlkTHloaWJCRWpqeDJFM3lvQWVCajhueUJndmN5WUVFMktITXpHWm5aR3RfVlNjY013X0tLRzM1OThEVUhZekI2YVVJV29mQXRaSC1kVHBHNWllSVR4QkplMkFzRVJUaVdNdEswUWMxcExzbFFNaGZXYUhF?oc=5"
+    }
+  },
+  {
+    "company": "Astrocade",
+    "domain": "astrocade.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$60M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQm9RMjByVlB1c1RRWUVWVV9seXNORlNRMVdBWkVkY1VaT3Q0SlBNTUM0U2tQM2RiVTB3TWhYNWkwY3BPckJCbVFxVHZLQlVWMWJpMEd4VTIwLVVQdk5nQ1Q4WGNXbnJZVmI2RkVmSEVrYkdlRXlZcFRCbkQ1ZEoxYjJXalFJb2dUVnhCSw?oc=5"
+    }
+  },
+  {
+    "company": "App Builder Hercules",
+    "domain": "hercules.app",
+    "funding": {
+      "round": "Series A",
+      "amount": "$41M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWVZV2pYX1lqVUZjRDd4MmlRWURLdjlhQkphb3dDSS1uY0p2M2Fza19iSXF4UzZRQnJIR2lDQXNHaWVwOFRNXzNJdGZScGxBWm1pckxNUTVNTlMxZmR5RDVKY3d3d2hEdTYwVXRudTJHYzBNazktbHM2d2hLS0tucEFQby1McUxmUjdNRl9SRzk0Z3c?oc=5"
+    }
+  },
+  {
+    "company": "Minds",
+    "domain": "minds.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$5M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0RnYmZzaVE0enRZOHgzV1JqdHhoSmtPUzJUa2lRN2xZYlNDZHVoTHBqT1hQYWRlTnE3Ymo3VFpIYVFUeXJjdXlnSWN3U2hKS1ZmYXhPWWhLOVdabGNHc2xGNjgxNVh3YUpGbEdTaGJ3cHJnYXV2MlhGM09mUk1BeTdnUjNjZTVmRnZaWm5waFJ3dUtHQmc?oc=5"
+    }
+  },
+  {
+    "company": "Formal",
+    "domain": "formal.ai",
+    "funding": {
+      "round": "Series A",
+      "amount": "$35M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbHYwMzkwR1lYRDBMV0F6R1cxVUVIXzRuQlROWWlpdGI5YWdLcmJyOGUxRVctT0RvWGhudG1lZUJiQWFFRmNSZWtLeTNBY21EeHBtb0hiTjdyd2lfdjJ1UnkyZENCem5iMzBzTy1jVlJoUHhYV3B5Ni1PaUhweFU0SjF6NmFFX2NUY0lkSXRORXc4cmhhMThORWw4T0M?oc=5"
+    }
+  },
+  {
+    "company": "World Mechanics",
+    "domain": "world-mechanics.ai",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$30M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa19QMi1RVGpJZk85bjQ4anQwbE13U1I5Z2VLVnFOcExBd0JpY0pWUTJCUUVOLWxDOWJnekFNSnVrUUNKdVJ2UjJqUXB5VE1PanpPUVVaRW1sU3Y4bGJuR2kyeG5QZDN4cENTNlhWaTBSTWVWeHVtMmsxeE5wOVFGN1VBb19oU3plbTh4SnI1blRhWW5s?oc=5"
+    }
+  },
+  {
+    "company": "Calyx",
+    "domain": "calyxtechs.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$10M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZU15X1RGMEtzeW1tUFh1ajkwNWF2aEgxTXBvV2EyU3FWQXZ2SmFOMkdxbXQ5YXd6RktKRlBhZkpRM0tMN3QteGxlbFZoTzRlSVRlb2s5aDJlR2E5bmZzdW40UUNBZ2dHcXdvcm1tbjk1eTNadm1DM0dzLTdoTXJnd0hPNDR6T2Zna2I1eQ?oc=5"
+    }
+  },
+  {
+    "company": "Khal",
+    "domain": "khal.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$1.7M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GcERFTUNWc1V4bEdseFc4eVE3R1N6NU1oejVFNXJVbEZJRlRmVzF1OGNNR0IyQVlIeHd6OFduaU5Uc0JQZlN6NTYybWU5Tl9SWW1zSU8teDRwMndUdmJjaGhuOUU0OUI1YnllU1EwS2dpSWVzenRhbWFR?oc=5"
+    }
+  },
+  {
+    "company": "Kora Security",
+    "domain": "kora.security",
+    "funding": {
+      "round": "Seed",
+      "amount": "$20M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0pNVjdhX0JmYVhOR1h6aUNkYWhzUkdRTHEwN2ZwQVlZUDIxNmNmZk9YVktpdHVQTUg1cTlzeVF0YlpjSFVwSmhHb2kyNi1Vdm9fdThxdUlnaDMxSG81ZVp3LVJubmx5SUxzZEJXa0t2YU9HT0dadExwcmpvUUxaeEs0SjRGUjFxWEZKS2NaT3VXUjFuWjZ2RWY3RmJjR1h5Um5OVFpWYV9SQQ?oc=5"
+    }
+  },
+  {
+    "company": "World Mechanics startup",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$30M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlqOFZ2ckk2bHNHTW0wU19DMm1ic3F4ZEtYMHNTWFdteWZPV3RCU190SHZaMURNdWVRMHBJSVA5ZW5UWHF6eWhqcHZJVXNSMi05RW1Vb2p5VGQyTEF1QUt4VDAwbDFOZmRyRDZlSWF2Q0JTWDZtSzV4R0dDVXdxN2xJaG45aTJleUNCb3NQdVRXemRXMUtUbzJrcFRjRTB4VXZXSkxhYzJQX2VwMVd1aEUtQTB6OVJy?oc=5"
+    }
+  },
+  {
+    "company": "Xage Security",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$65M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcG5nVVVBMWZBZG9PTnhPbFlfTzM5b0FjUUw1ZjFRRVk0a2lZb04yWWwyYXZTZk5nREREQWJ3VWpKOThPT2R6ZV9iQ1dPNm9pbXJUU1RfWGxCLVhqekNaSm5QcTZsMU1mWkJUU2pDdXV4eko0NnNBQmlBTmFEbENQX0d5Z253UUdrM21ZS08wZm5XVkcwSUFwM05R?oc=5"
+    }
+  },
+  {
+    "company": "Curium",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$9M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQaFV5VWxqU2kySGpJWDBYOENOdU5wTVpkSUUxSVFCZGs2NWt2bzFoWFhid25XOFRIYmozQnc1UG9WTEdvUlF1TGdQc0IwU1I1TzlMejV4dTcwZFVMNXRLMXhYVDZHX29qR29nSnBsMnM0dFot?oc=5"
+    }
+  },
+  {
+    "company": "to AWS, aged 25",
+    "domain": null,
+    "funding": {
+      "round": "Series A",
+      "amount": "$62M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFdONUpvbVpFaFBtUjRJVUJ2MWdZaHE4YVliMGpQNnlINExqeGt3dVNHMkU2cUc3Yy00Zk0wdGRzU3JTS1VGMVpINVFFNHFieUZadERnVWx3bGZiYko5N1BuNUsydXM0OU80YXdqRUJJSFVISy1jV3phdjBZZldYWk4xUGJ2djNBbmxETmFJTllabTM3ZlBPSFpzVF9tRTQ0b3YyUmI5YkQtMExhVTVZR1VDd1B5SEdwblJhUHN2WDE4YnhGT09tZXctd0lOSG43dE9rMm1kN2t0dkpvZGJqRDM4ZkVPdw?oc=5"
+    }
+  },
+  {
+    "company": "Hercules startup",
+    "domain": null,
+    "funding": {
+      "round": "Series A",
+      "amount": "$41M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUFhdE9tLU1nQ1E5VEF6YlVDNEZZbGhEclV0ejFKOFhDcmRXSnFFMGEzSl9mM2tUQ2xXNmtyNVBUQTRjMUdUTXY1cGktZzA4aGZIRmp3ZF9VTVRkOTR1SFVnRmdYY1hFMUJBYXl3NFRxeXFxaHdpNno5LWtFOVVaVG9pdnc1aHdRUUZvYlpVX2FhQnVMV0tKbVZR?oc=5"
+    }
+  },
+  {
+    "company": "Karta",
+    "domain": null,
+    "funding": {
+      "round": "Series B",
+      "amount": "$50M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUE1oMzRQVkFHSW5NMU5SZXNMU1JWNlNPTEJ4enM2MmdzTlhyWkh5emM4YW95cEVoYTVIaDJ3ZUliczM4R1lLQThGcWk5ZHpEMUhZTHVaTWdFM0JFRU52ek1IaGxqYXA3SUJnTl9mNWE1SUhKbTJsWmRpdWNRTFNVWjJxZk1sd3QxYlJ4X05EVzNiR1ZHaXhpU0tpakRQdUFINTFRT3g0ZE8xQk43V3FR?oc=5"
+    }
+  },
+  {
+    "company": "Ocean Atomics",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "$75M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXVyNU1KMkZweEtwWUM5b2tlbnU0eEhqMFpYaEhyYW1uWWt1eUQtdFBLVk9GUktya3daV29wc2RyVGo2aDR6bVV3cGhFd2NZTTNzdDFLaVg2anl2VlFmS3VyN0hZZGItVEFHM3FDeEZjSUttRHd3c0poaDhpRzZTQVJXNm5NbHp1WHd0UGtPRG15Vm12cE5PZ0hNSEotVG5VT2VWelAzb1dOWlQtd0s0?oc=5"
+    }
+  },
+  {
+    "company": "Perfect",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "$70M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT3pFRDZSNXBHSmt4aWpQVjVsNHVTcXAtRElhNDJtTmxJN3FoUkp5dTdRLXp3NGJ3XzQwYzlvZ0J6YjJLMnFEam9RLTI0MkRBTFBvdmgwdXRCQ3R0ckd4ZldvaEFRaGFKUUdNTU0zdFR4QnZzdnc4R1U5WDZxaUVwWjJQZXdZOTJYczJYUmxFQmtZY1dNSUVwN2lyaGRhMkd6bzU4QjhKS0Nxb3pIaHE2NTR5ajRITjhXQkhIUGdXdXU0N0lrcWo3MXVITGsycjRBMWp0NkxoaURjQUdnWHpMSzJQZnFfV1lON1RXblJqOHc?oc=5"
+    }
+  },
+  {
+    "company": "Mecka",
+    "domain": null,
+    "funding": {
+      "round": "Series B",
+      "amount": "$126M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGlTSnV4M1VLX3lGQnVEcVdsZlpCa0dXUXpiWDZNYWllWGhoYXAtcnB6MXc1QW1JR3FNdXkyZkJxMFdYNHl4SFlMNEIway1RZDVoV1lUWWJzTGliUHJmdk5xb1ExS3JRUWZxLXQ4eTZXbzk0Z1BNa2w4STN0QXZ6Z042VDQyQlV5b1NpTzBYYVNDUQ?oc=5"
+    }
+  },
+  {
+    "company": "IIT Bombay Startup",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY0RleG5sWEtsNTFtaUVEYUc2MGlYZnV5YUgtc0IweFQ5SWZweVFfSDVVTHJzVUUyNkxvWm52RE9wMHJVU1ltSjVPRzgtelBrWVRTSFp1WmpDZHFmUVlGdlY1anlSS0RETDg4NUhCRkp6TWozbWJIYWVXeVpyRFBfWklJWEhLR0M4UG9wQ2hNay04N0RIaWM3QTlrLTR0WXNwNFNUckNUTlZxT1hOOTNsM19qOVNmNFRrX2h6MXM5djdSYlIydHZfeUFWM1Y?oc=5"
+    }
+  },
+  {
+    "company": "EarthEn",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "$4.2M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT25OZTU3Y01vcGlYN0xqU01jNV9QNEpETzVlaHFrbkZRZW4zNzZyOFNmUFlFSVBjZ0lsRnlBcWowNzFQYWFfTWZWNk90Q3RvVWtrSUVPS3UtZk8xUFVHUlVaMTlLQXNYeGV3X1R0Z05zQ1RMUE9DM3E0SUl2enRYUUczRUdLZEVDNnItaS1oVWJoaGFCTmswcDViUGdDNV85d3c?oc=5"
+    }
+  },
+  {
+    "company": "Hercules",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$41M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlMtTUladGZzbzAwQU4tZmZ4X3ktX2ZhZGloYnBKejRMa3E1WkpiOXJnYVp5bFkyWFZ0Y0VYTVBNWWs0eF9IZEFEcGl0WkVkcTBXaEdFVW4xTzJ0OVdzTWlhd0pETldBS0dtRnFpWENMU3dESldqVzF2YUVmeWpGaGotbUl6NjJkbUVXRVhUSmU?oc=5"
+    }
+  },
+  {
+    "company": "Seattle startup",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$6M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDV2R09SeEVwWEtpSTJqMFZyUVE1b1Z0bWhUOUNYQTdzaG8yUmlfYkdsR29veE92Z0Y2WnNTNzRRNWxoWTA2WUd5cE53WEIxcjBxNjlMRGxWV3dGaDR5d1hVWTF3ZWJfcjNDSUlueUJsbnB2VGF4cHgwbEhJQTVqbE1vZ2h0bVg4SXEwVDhpSERDOXFQc1BqeGN1bGcyWE93SmRzQw?oc=5"
+    }
+  },
+  {
+    "company": "Founder who sold Fig to Amazon",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$41M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTQ4aHRwUEtBM20yeXVELWVQVzB2WjVUSTJFNDJWdVNqa0tFV2Q4TmVtcUNzbGR1QkxfY1NUZTJTTjRTa3FOYjA3Yk5Zdmp5R09jeUlUT0xwVzlVM0I0Q1Q3czhSa1B1SW5nMHRrcnMwQXdNM25ieG1RcW5qVFhEQ3p2aWVGemZFZGE4VUJkQjhVWi1ZSHF0ay1BazZ3aWx3VHlPZUhpdUtRVzJVUUNXdg?oc=5"
+    }
+  },
+  {
+    "company": "Straddle",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$10.5M",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzgxN0pYQUprTGFubUphZmZEYWNFNEFDa21vcE9rMmRFb2FpanBOMkZYLWxCTVRMeXlpenNncmp1Qlo5VjhZcjJQMHotX1BMVXJNc0hLUFpEWlo0OXlOSEdJeERLQmlNVjI2MmhyZkdEeXZ2SjZJSHh1TDV0NzRrR0VOMUo?oc=5"
     }
   },
   {
@@ -60,16 +330,6 @@
     }
   },
   {
-    "company": "Formal",
-    "domain": "formal.ai",
-    "funding": {
-      "round": "Series A",
-      "amount": "$35M",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVpqQ3NnTEY1blBLeTdKTmdlVkJpM0Q0Q2x3X0ZMNnpqbll1TDlNejduT3Azc0F1STJFTmRLSWVKWnRiaEtXS01tWGVRdE82alpIejRnVVhBQ2hnemMwYWM2T3YxQTl2NW5pZkgtNGM5V3FTX0VjeGVqWGpMRDl4Qm5RY1pEVXN3ZnBV?oc=5"
-    }
-  },
-  {
     "company": "Opmed",
     "domain": "opmed.ai",
     "funding": {
@@ -117,16 +377,6 @@
       "amount": "$100M",
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNDBqZ0FzZ0RZX0tFZ2VXUW5iNFJPV1U1cFlVemNWOVNHNERyc1NpZFhRclI0dHhhODA2dXRfOGkzalVaZm5XZzF6dERraVBCLW1lYVZYS1VDeWFMaFk0aC05SVRQZmZsS1R2NURsWGxqaDZNd19qa1p0T3B3QlN1RG5uZE5vQ3d3TE1zMllCV2tWR2hURkJESDVNTVB3c01oNlN3emk4c1A2cWdubW9VV2s4R3VSRHYxeHRPdTU5VTcybXR2ckkw?oc=5"
-    }
-  },
-  {
-    "company": "Kora Security",
-    "domain": "kora.security",
-    "funding": {
-      "round": "",
-      "amount": "$20M",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnVuLVBpZ2Nvd0l3NE5MNTJySGp1SmxSTFMtWno5cnV2STFNYlJzcG1qc19lbmIwbERQSHJSRTVEMUVRMWl0a1NKdXhvMHplQ3ZqRzRZSEVKc2JjRjVmZGVDZnQ4MFB1NkFxNnRwOFBRUTVGVXNNMFU0aHlMZUFXYk9pVWN2QdIBhgFBVV95cUxONnVuLVBpZ2Nvd0l3NE5MNTJySGp1SmxSTFMtWno5cnV2STFNYlJzcG1qc19lbmIwbERQSHJSRTVEMUVRMWl0a1NKdXhvMHplQ3ZqRzRZSEVKc2JjRjVmZGVDZnQ4MFB1NkFxNnRwOFBRUTVGVXNNMFU0aHlMZUFXYk9pVWN2QQ?oc=5"
     }
   },
   {
@@ -207,16 +457,6 @@
       "amount": "$1.5M",
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBHb0VKMjlONVF2TUF4R25JSWNiZVIyUVFjSkw2TzBpeklpa1A2NnNkMFBfTkZ6YU4weU1JdXhLTQ?oc=5"
-    }
-  },
-  {
-    "company": "Ocean Atomics",
-    "domain": null,
-    "funding": {
-      "round": "Seed",
-      "amount": "$75M",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByaFM2TEhxbnAtUTNmX1VDV2Y4MHcxYk5tS2lQT3oyXzJLV1lIZ093YnRrVTktRlUwYzltV1JsajVNTU9VM0x3d0lpb25velVzaWQw?oc=5"
     }
   },
   {
