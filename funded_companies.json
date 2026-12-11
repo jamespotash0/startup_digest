@@ -1,5 +1,115 @@
 [
   {
+    "company": "Runlayer",
+    "domain": "runlayer.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$90M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblF4S1pFVDZOZ0FxN0lWRXNuUU5wLTVUOVhEaUZZNGxZSmlXc3had2VSVmpieERLdTNTb0w1aEU0cHB1XzYwMnRDVFZmM2lJMkJUNHVtcXZzNy1Hc0FhalZtYVpkZDRsbktpV255QlhDYjNtcEw5ZlBEM2NUaEp3TTZMMFBQWkNZSVRRMU9UY04wb01N?oc=5"
+    }
+  },
+  {
+    "company": "Ascertain",
+    "domain": "ascertain.com",
+    "funding": {
+      "round": "",
+      "amount": "$24M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbk5FY3BUSzNsMDJLZFhOVnk1SFJRa1N5azVTaXV2U1V5cmRySUpKeWV4ZVdBQURCMHhkZlFSa1VXYXJwQTQzNy1Fb21pbVBWUlVJT3NIYm9hX2p5UFVib3FzX3I2TmxqVVQ5VG1WYnZWTkt0X0tzajlHZWMyZkZ2MmNId3pENzI4ZkVHTTNiYzVJN09YUkE?oc=5"
+    }
+  },
+  {
+    "company": "Burger Index",
+    "domain": "burgerindex.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$4M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUU5BdFY3bGZGNFlwcE03SU1LMjFkMUtwUEJTNUU5Qjd1MWpxRkdpZloyZEh6eUk4Y2ZYUHJkYVBMeDhicnVtS0F4VXlWNnRZWmFuX1hkR0FsMElwOWVXRmZjU0RJanJPdmR0eUU2enlVRVlMbWNDR0JKZzYtT1FzSjlKeUNEc0RhbFFieFNTYi1kbzlpdEFHdWlB?oc=5"
+    }
+  },
+  {
+    "company": "Gojiberry",
+    "domain": "gojiberry.ai",
+    "funding": {
+      "round": "",
+      "amount": "$4M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xa2l4RG5ITmJRcDUxNkl0dWxQbzFmbXNXZWpqRnZPS0JYbVN2bHQ0TXdldXVJYjhCMTVsV3A3X01mTkQzdFk4aFlVdVBmazVmaklWb1kwTTN0b0hJeFh0cWhHZXlOUmVTWGxjUFJ3?oc=5"
+    }
+  },
+  {
+    "company": "Rive",
+    "domain": "rive.app",
+    "funding": {
+      "round": "",
+      "amount": "$12.5M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEFtckxoWW5TQ0xtcHFMelc5UWdTdjg1S0p1TWdoV3JnTHB2MlBWOVR5N2VTN1BqZ0V4aGNkUE9nV01kN0xlRlVXLThiUTlFamRvVkgxa2hIbG5oeFltQkh4S05mQ2JNRnBhTFZfclBEcXUxbVU4S1hfZnBVUGl2SnRDNzlMajFKRnVxUXl3aVRiODI5c2c3QWNB?oc=5"
+    }
+  },
+  {
+    "company": "Hercules",
+    "domain": "hercules.app",
+    "funding": {
+      "round": "Series A",
+      "amount": "$41M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1FVOEhqTVdrM0xxTDlOMThwZEVxX2RQRmdPVFdxMmxLSW0wQzF2TFV3ejZNNUJOUHlNZTZjVlN0bVg2SzFrcnBOaU9RUm1GQWpXN25SeWJ2ZmZ3eklnTmtiSXYyWXkzMlFBNDRwQ250MEFkY1RLQzlURlozbkQzN2VPdVZnSDU1NmJlNUZSSFlBcFZTUEpuX25aZVJ1Wl9hR0NGUm0yQlV5NjhmczlGRzJKV0s5MmM?oc=5"
+    }
+  },
+  {
+    "company": "Curium",
+    "domain": "curium.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$9M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5Vk5FRUFHdFBMb3pUcmZScGpQZkZueDBKOU9XS3ZDQy1PX05Za3Qxc1JYVjI3V3B3LWRqNmlQbmFYZGd2?oc=5"
+    }
+  },
+  {
+    "company": "REMATIQ",
+    "domain": "rematiq.com",
+    "funding": {
+      "round": "Series A",
+      "amount": "$23M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFp2d294MU9kVkNaNTQ5a0hvcU1KR1NST1o3cUhudktJSk1zdzNMejAzX190c3hqWFJITm44aEFJZm1jZk1UWThJaV9pek9pM3NmVmNuRXRrcDdKTDc3WnJpalBVNXpvYXNEU1dhaXFNYUktdUxJWlJONW5TTktvOEZKUVlESG13WEZOQXhNM1RFTTY2VUE?oc=5"
+    }
+  },
+  {
+    "company": "Oolka",
+    "domain": "oolka.in",
+    "funding": {
+      "round": "Series B",
+      "amount": "$45M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzJtQVd0aEFOcndWN0x5a3Zaa3VjdGpXVVROdkU2bzE4bG9tRUFhQVFEMlNHWm92NDdBRkRLbjVCQWU1MHB5RTU3WG9kY0lUMUdJbmhhOVp1WmZqd004VFIwc0paQ0tvbTBLdlQ1SF9kZmZFa2t1c25mOTRGUUVEVkZNd0dwM0VMeUxTTzJyX3h4ZE5WV2dSWF83enotNFd4c0RMZmpDMWRsREdsUWdZRUJaQjYwT1B3?oc=5"
+    }
+  },
+  {
+    "company": "Conduct",
+    "domain": "",
+    "funding": {
+      "round": "Series B",
+      "amount": "$100M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkxTUVlnS25RbU83dVI3RUwyQWVMLTZuRlJkTTYxVVZmRE4xcWFsSy1IRTAzSFNFWkp2Q3cxUWZGdnRTVDV2TlRJYjU4bndTcXYwRTJNYkFPTTgteV9LWHNCbnVoRGFWb2hVOW1UWTN4WFpWOVBmMmxVWXVPQm44Y3RVVGZBa01XM2c?oc=5"
+    }
+  },
+  {
+    "company": "to AWS, aged 25",
+    "domain": null,
+    "funding": {
+      "round": "Series A",
+      "amount": "$62M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFdONUpvbVpFaFBtUjRJVUJ2MWdZaHE4YVliMGpQNnlINExqeGt3dVNHMkU2cUc3Yy00Zk0wdGRzU3JTS1VGMVpINVFFNHFieUZadERnVWx3bGZiYko5N1BuNUsydXM0OU80YXdqRUJJSFVISy1jV3phdjBZZldYWk4xUGJ2djNBbmxETmFJTllabTM3ZlBPSFpzVF9tRTQ0b3YyUmI5YkQtMExhVTVZR1VDd1B5SEdwblJhUHN2WDE4YnhGT09tZXctd0lOSG43dE9rMm1kN2t0dkpvZGJqRDM4ZkVPdw?oc=5"
+    }
+  },
+  {
     "company": "Zo",
     "domain": "zo.computer",
     "funding": {
@@ -27,26 +137,6 @@
       "amount": "$3.2M",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaHdndGlsN3Fmck5yYVdRQzdWRi1OdERQa2otMkZHSDRKSlpyRTE4V1MteERPMXdwaVlNbk9EM1hPM2l3MWd4b3lGdEYwMDVjVl9IQmI3Skh5VE1zS29TTjN4bG5KWUQtMEc4bk80VldLcm1Gb0k4b2xyZXVjWFpSYjhXdy1zX09PUWZJblUwdS1OSXpKQjktbk5aR1Qtb3NFMTN3VS1QMA?oc=5"
-    }
-  },
-  {
-    "company": "Burger Index",
-    "domain": "burgerindex.com",
-    "funding": {
-      "round": "Seed",
-      "amount": "$4M",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXZLdEJVbXFRWGc5LUIxclRYZU91UTZ4eGJvRnl1Z1FEZ3hfZEZoWkFaUkNuWHF0NGM0bzNFYU5GcWVubE5GamxHc2dReEZTNGViT2ZOWFVQaDhmX2xBSXZ2LWduT0hXSG9ya1ZjZXd3RnhQcDlfWXZtR1hTSFlJclBkeWpFcmRCTWVmNW1JcFdtSk1LQWRRX0xzT1ZXb05jM2ZtbExoRDhhUQ?oc=5"
-    }
-  },
-  {
-    "company": "Gojiberry",
-    "domain": "gojiberry.ai",
-    "funding": {
-      "round": "Seed",
-      "amount": "$4M",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHhWQlB2VVBjSVNaeGNEMW9LX2RLWTBtajM0M2hkcHk3OWRLWGVkQTRleVZlckpiS1Y2VERudWg2LUozdWlkTHloaWJCRWpqeDJFM3lvQWVCajhueUJndmN5WUVFMktITXpHWm5aR3RfVlNjY013X0tLRzM1OThEVUhZekI2YVVJV29mQXRaSC1kVHBHNWllSVR4QkplMkFzRVJUaVdNdEswUWMxcExzbFFNaGZXYUhF?oc=5"
     }
   },
   {
@@ -150,26 +240,6 @@
     }
   },
   {
-    "company": "Curium",
-    "domain": null,
-    "funding": {
-      "round": "",
-      "amount": "$9M",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQaFV5VWxqU2kySGpJWDBYOENOdU5wTVpkSUUxSVFCZGs2NWt2bzFoWFhid25XOFRIYmozQnc1UG9WTEdvUlF1TGdQc0IwU1I1TzlMejV4dTcwZFVMNXRLMXhYVDZHX29qR29nSnBsMnM0dFot?oc=5"
-    }
-  },
-  {
-    "company": "to AWS, aged 25",
-    "domain": null,
-    "funding": {
-      "round": "Series A",
-      "amount": "$62M",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFdONUpvbVpFaFBtUjRJVUJ2MWdZaHE4YVliMGpQNnlINExqeGt3dVNHMkU2cUc3Yy00Zk0wdGRzU3JTS1VGMVpINVFFNHFieUZadERnVWx3bGZiYko5N1BuNUsydXM0OU80YXdqRUJJSFVISy1jV3phdjBZZldYWk4xUGJ2djNBbmxETmFJTllabTM3ZlBPSFpzVF9tRTQ0b3YyUmI5YkQtMExhVTVZR1VDd1B5SEdwblJhUHN2WDE4YnhGT09tZXctd0lOSG43dE9rMm1kN2t0dkpvZGJqRDM4ZkVPdw?oc=5"
-    }
-  },
-  {
     "company": "Hercules startup",
     "domain": null,
     "funding": {
@@ -237,16 +307,6 @@
       "amount": "$4.2M",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT25OZTU3Y01vcGlYN0xqU01jNV9QNEpETzVlaHFrbkZRZW4zNzZyOFNmUFlFSVBjZ0lsRnlBcWowNzFQYWFfTWZWNk90Q3RvVWtrSUVPS3UtZk8xUFVHUlVaMTlLQXNYeGV3X1R0Z05zQ1RMUE9DM3E0SUl2enRYUUczRUdLZEVDNnItaS1oVWJoaGFCTmswcDViUGdDNV85d3c?oc=5"
-    }
-  },
-  {
-    "company": "Hercules",
-    "domain": null,
-    "funding": {
-      "round": "",
-      "amount": "$41M",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlMtTUladGZzbzAwQU4tZmZ4X3ktX2ZhZGloYnBKejRMa3E1WkpiOXJnYVp5bFkyWFZ0Y0VYTVBNWWs0eF9IZEFEcGl0WkVkcTBXaEdFVW4xTzJ0OVdzTWlhd0pETldBS0dtRnFpWENMU3dESldqVzF2YUVmeWpGaGotbUl6NjJkbUVXRVhUSmU?oc=5"
     }
   },
   {
