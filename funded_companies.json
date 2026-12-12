@@ -1,12 +1,62 @@
 [
   {
+    "company": "Reflexivity",
+    "domain": "reflexivity.com",
+    "funding": {
+      "round": "",
+      "amount": "$52M",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3Y1RlI3Y3BLNmZfNnhYX0J2clR5R3hPSERNb0hGWmN6X0h6TmpETEdWYTIyeXItVzhsUF96ZkJwUmh1STA5VDlHNXpiNVpvVzJ6ZklVZ3E5cFRWWktGUVZwZGZEVnVVY0c2dFNhMWhBM0t0bnI3eHF2UzhZcXF6X0ZIZkl6bFktbFMwZGJlZ1pBSEJMNDBjaExPOVJSQTNFbFFscmwxNlB6QQ?oc=5"
+    }
+  },
+  {
+    "company": "SandBase",
+    "domain": "sandbase.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPanRxejhCYjd5NWIydmNQNFpyMjJJRTVfNGdwZVBMdmtpSXJaa2UtODVUV2pFc29lcjRPc29rdzJIOUMybldHZFAxUmxWTU1KS2hJbEpuWDFZSXZvSlowbWxlM1ZkX1NRVktaMTk3SDhQR3YweHI3RU10MkE2TDNIbDdLRFk1dnNZNWNyYm40R1FVNkgyRUdoQUpjc1hnNmNXZklXSXE3NGNUOGxWN2JRWDk4WjJraVpqaFRKNV9rOXhaVHlBWVgtWGRkak5JMWFhUEZv?oc=5"
+    }
+  },
+  {
     "company": "Runlayer",
     "domain": "runlayer.com",
     "funding": {
-      "round": "Series B",
-      "amount": "$90M",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblF4S1pFVDZOZ0FxN0lWRXNuUU5wLTVUOVhEaUZZNGxZSmlXc3had2VSVmpieERLdTNTb0w1aEU0cHB1XzYwMnRDVFZmM2lJMkJUNHVtcXZzNy1Hc0FhalZtYVpkZDRsbktpV255QlhDYjNtcEw5ZlBEM2NUaEp3TTZMMFBQWkNZSVRRMU9UY04wb01N?oc=5"
+      "round": "",
+      "amount": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlc0S1VLdlQwMmhBTnRjOEZ0OE9oNzlfMUVKRDd6ZHFBMklMNmlMSEM0RThHZVIwQ0xfMmg3Rl9pN1NZblJNdkRoalhzdzhNZTctT0owTkxRVXREYWVVVEFid1J0Ul9rUHVreUk3QzVQeHVPMnU5LVBDbDBCZHdwZkJtMVByd1JOa05wVGhEdzFadm16Q0RGWWtmcw?oc=5"
+    }
+  },
+  {
+    "company": "LatentWorlds",
+    "domain": "latentworlds.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$31M",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BQkVZZld6NUdaOGg2LU5Sb1NfOVBPalNDdFp1Vjg3RjdSQVF4N2tiREx0T0hYdWMycEdCUkQ2Vm11elZYazdLV3Flek55bmlsckhjTkF5WGlSSENCakR2TkQ3ZW9RWlQ5QVJUajhDS0NzbDN0ekFsRWV6VQ?oc=5"
+    }
+  },
+  {
+    "company": "TBX",
+    "domain": "transbnk.com",
+    "funding": {
+      "round": "",
+      "amount": "$30M",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUG5TZjQ1dzYxdjlqV1BzYWs3TmI3M1VTejR0SThKOTBqc0dZREh2UFRKYmstclBwV0pFcHZ4VWQ3QjlYQXE4dlMyS0tqSXo5V01ETEFfeHlreXpERUpqclAxdTh0emo5X3lUT0hCNDJVSzRMUHUxdkVaQmhMVG5NYXZxaVRPbllCTmlGQ0V1d0kwSFkxS1hfMmlGaktZUDBDOUpz?oc=5"
+    }
+  },
+  {
+    "company": "Delightful AI",
+    "domain": "delightfullabs.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$12.5M",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXdfRDhKYUsyOVdzZmsyREkzbXBCQTYwUW56cnRsR3A1aG5JbVFlUmJHYnZ6bE5uMHJ4bHMzT3k3Q1R4VTI3MVoxbG5ZQUtmV2VfZ01lSEFTSzAzZGZpR2hWR094R21ubFhLMFlUemNjQUZmXzYzUHJLMTVfMDNlLVNKV0R1QTZ0V2hnbjZ0VVBlS0FpNWJsQ0x3?oc=5"
     }
   },
   {
@@ -337,16 +387,6 @@
       "amount": "$10.5M",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzgxN0pYQUprTGFubUphZmZEYWNFNEFDa21vcE9rMmRFb2FpanBOMkZYLWxCTVRMeXlpenNncmp1Qlo5VjhZcjJQMHotX1BMVXJNc0hLUFpEWlo0OXlOSEdJeERLQmlNVjI2MmhyZkdEeXZ2SjZJSHh1TDV0NzRrR0VOMUo?oc=5"
-    }
-  },
-  {
-    "company": "Reflexivity",
-    "domain": "reflexivity.com",
-    "funding": {
-      "round": "Series C",
-      "amount": "$52M",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3VFQzJnTXFyTEpiUWdoM3BiRDBBS0VhT0MxVnRJYkhOeFhCWkRzbUNOYlF5UTVPUC1hTjA1RmRpQkZleUd1bGlSQk53eFdIa1ZyQnpEUUtZblRnbjMzZGtsdE54b1F6NmdaX0VQaEZKc0wzQnRhcWxhZVktNmN2b1UxRUloWXpHR2plQ3Fn?oc=5"
     }
   },
   {
