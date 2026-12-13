@@ -1,5 +1,25 @@
 [
   {
+    "company": "New Lantern",
+    "domain": "newlantern.ai",
+    "funding": {
+      "round": "Series B",
+      "amount": "$55M",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjMHNoSl96aXA3MnJCb0JkZ3VtN2M2R05rd3ZMbU1nNnl0NXVMeDVhTEF3OTd6Q3N5WWVjaTJjVlBzV1J3bEJjYnZwdmpNd0pOUDVF?oc=5"
+    }
+  },
+  {
+    "company": "Live2.ai",
+    "domain": "live2.ai",
+    "funding": {
+      "round": "",
+      "amount": "$14M",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHg4YW5vSjFwVXlMT25OZTBoQzBnSGtxTEJBY3VBNDh5bC1TSGR6eS16WXM5STVrc3E1TjluMUc3UkpSYjh5MXVISy1nQUtCNnZ5X0V6NjlWXzk3Sjh6NFNnaG1ncmRKMzFSTE5iZEw2Y2prN2pRV3BkV2lVUEl6R1F0UmRYV3lXaDc2aVFDTQ?oc=5"
+    }
+  },
+  {
     "company": "Reflexivity",
     "domain": "reflexivity.com",
     "funding": {
