@@ -1,5 +1,25 @@
 [
   {
+    "company": "Runlayer",
+    "domain": "runlayer.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$90M",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xM2FyUk5SdS1ZQXgtS0JIVGRHZHdaSmFTZmtFdFhLMUxJYUVQc29LV1N5VWczd3V6UHJraXdwLXhuQXBmamltNEJPRVNwbF9pWWE0?oc=5"
+    }
+  },
+  {
+    "company": "LatentWorlds",
+    "domain": "latentworlds.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$31M",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjd6ZVNIVGgwUXdFRWh0SUgtYk04bnlWMWhyZjQtREhRSlhJbjBvLUV0QVlSN25aRExEN291ekJKSjdRVmtoQS1PNjhaeWx1VGxR?oc=5"
+    }
+  },
+  {
     "company": "New Lantern",
     "domain": "newlantern.ai",
     "funding": {
@@ -7,6 +27,16 @@
       "amount": "$55M",
       "date": "2026-12-13",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjMHNoSl96aXA3MnJCb0JkZ3VtN2M2R05rd3ZMbU1nNnl0NXVMeDVhTEF3OTd6Q3N5WWVjaTJjVlBzV1J3bEJjYnZwdmpNd0pOUDVF?oc=5"
+    }
+  },
+  {
+    "company": "Blunom",
+    "domain": "blunom.ai",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$2M",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFh5MDlfekI4M3lnYVIxaFJGa1phSnJjdnByX25ubFNVUlItV2FVVk1YVUsyYjRHYzlRdjRTblFlRk1VMTRCTGJQalZMa1ozMHRqdFprNW1qVmZfMTlxMi1vM1J5MlpUeGtQY0d5SkF4ZHJpLWdHdEI5a296c05lcldNQWNGRW1sZEh1Sng5TnduVDRBWkNGb3I3cTFqcTF2OWxhaDFB?oc=5"
     }
   },
   {
@@ -37,26 +67,6 @@
       "amount": "",
       "date": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPanRxejhCYjd5NWIydmNQNFpyMjJJRTVfNGdwZVBMdmtpSXJaa2UtODVUV2pFc29lcjRPc29rdzJIOUMybldHZFAxUmxWTU1KS2hJbEpuWDFZSXZvSlowbWxlM1ZkX1NRVktaMTk3SDhQR3YweHI3RU10MkE2TDNIbDdLRFk1dnNZNWNyYm40R1FVNkgyRUdoQUpjc1hnNmNXZklXSXE3NGNUOGxWN2JRWDk4WjJraVpqaFRKNV9rOXhaVHlBWVgtWGRkak5JMWFhUEZv?oc=5"
-    }
-  },
-  {
-    "company": "Runlayer",
-    "domain": "runlayer.com",
-    "funding": {
-      "round": "",
-      "amount": "",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlc0S1VLdlQwMmhBTnRjOEZ0OE9oNzlfMUVKRDd6ZHFBMklMNmlMSEM0RThHZVIwQ0xfMmg3Rl9pN1NZblJNdkRoalhzdzhNZTctT0owTkxRVXREYWVVVEFid1J0Ul9rUHVreUk3QzVQeHVPMnU5LVBDbDBCZHdwZkJtMVByd1JOa05wVGhEdzFadm16Q0RGWWtmcw?oc=5"
-    }
-  },
-  {
-    "company": "LatentWorlds",
-    "domain": "latentworlds.ai",
-    "funding": {
-      "round": "Seed",
-      "amount": "$31M",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BQkVZZld6NUdaOGg2LU5Sb1NfOVBPalNDdFp1Vjg3RjdSQVF4N2tiREx0T0hYdWMycEdCUkQ2Vm11elZYazdLV3Flek55bmlsckhjTkF5WGlSSENCakR2TkQ3ZW9RWlQ5QVJUajhDS0NzbDN0ekFsRWV6VQ?oc=5"
     }
   },
   {
