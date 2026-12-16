@@ -1,12 +1,22 @@
 [
   {
-    "company": "Humanize",
-    "domain": "humanizetech.ai",
+    "company": "NetBox Labs",
+    "domain": "netboxlabs.com",
+    "funding": {
+      "round": "Series C",
+      "amount": "$85M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFRJanlxZUp0RDg2SVJobVVNTjIzXzV5czR0MGpEdlMtanU4YjJBS3pWMmtpODFaN1pkcl9PQmoyYlpocXVTeG9FcVIwRnpzcDNlbGpWUzdfYTVxSWgxWXA0eHllZENjUmJqSnYzM2JUR0lYM19WWXFJZlNuVGxkaWtEZ0JoNnRvc3JsbnBaWlk3aTQzWlE?oc=5"
+    }
+  },
+  {
+    "company": "Aktoria",
+    "domain": "aktoria.com",
     "funding": {
       "round": "Seed",
-      "amount": "$2.71M",
+      "amount": "$6M",
       "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0wtUmNub2pTYkRvd1o2czIzTHo3NlhMdWxWaVBGRUlBTWd2TTI2b1N5Z3ppbnJhY25NMm1ZSjdrU0M4WVcxUGxuejYxbFdabVBvMXNNRWQ2S3lmX0xEbG51bnhmMGNfeEFvMkVoU2dBd3I3WEtCMzhnc3gyMzRqamw2X04wdE1pUGZndVdtVTFIeVN2MTJUYVhYeWF3blpnd1piQw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aZFdhSU5RUWNRQWt2aDRWSncxOUhtcy03dVJKOVhpYWhUN3EzYWhtX3dHb3VJU29zQVV2TXlkMUNuUHhCcVUyeGJMblY4cThkNVI4?oc=5"
     }
   },
   {
@@ -17,6 +27,206 @@
       "amount": "$4M",
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0NfN1NnZ082WHRocEVTejc3ZVEwUGpMX2VhNWYwR29TQjZXQWZLYjhBNTZaRGZCQkRtajhmazF2VThRNjU4UWdDWU51X2R5ZkdyTmgzTmliOGV6cTVrT0ZJWVRMSTRrcnAwajZzSEpaekhGZzNyQVFkUEN5VjdFOVl6OE1aMmJCTjBxbklzdnN1TUduSjdsNTlSNm1RRDRCUlU2aExYazNfYVpldlhKaW8wY18yQlB3MUhDRWJCWQ?oc=5"
+    }
+  },
+  {
+    "company": "Bonsai Legal",
+    "domain": "bonsai.legal",
+    "funding": {
+      "round": "Seed",
+      "amount": "$2M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdEVLZDVKZ2NxVWtoTUs1eThoNzFpNl9HNWRVMEE4dkEyTzFzMkpTQkE4TTk5dnoyemFEV0Rjb3lLZ1ZORVZuY3JBc0NSTl9zM2VWeXk4bXdSQk52OE9sTlA0NjN0a1d3QmY0MklSU0ZTS3dERU5EdFFmcXJkSXVuZ3ZWbW1OTlYwRGotXzAwbDFyQ2dmdWFuUzJGeTI?oc=5"
+    }
+  },
+  {
+    "company": "Rapidflare",
+    "domain": "rapidflare.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$5.7M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFVKWTFXMkJTMmxGTFZOQ1pkNjhJdGs0ZE5CeU5JcTMwaVJqckI0MjFrZTNvWml4bmV6SG9YcnNxWThVcTV2ZXM4dklKV3MwY0hsblQxNGxkaGNQY25OaVNvejhQSWlKRFdEQ3o1TU1wUzFFc055cHN1TWthcnJXYmgxa3BiSjZrdVhKWA?oc=5"
+    }
+  },
+  {
+    "company": "Freebuff",
+    "domain": "freebuff.com",
+    "funding": {
+      "round": "Series A",
+      "amount": "$13.3M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYng5OFllQ2NvR1NTSmp4dV9PSXJmS2FYa2wzWHJpdEZnUm1xbWFVenI3N2VXdkJwVzhscEFJWWl2ZUNORy02X3hkRnIzNno3UFlzVmt3RW90X0tZUm1pUFdpODE4NDZPV2c4dGxvOWw0ZG9wTW45MGlvNEZNRHFkbXgtcEZiS0pkNlMweFZQMlI?oc=5"
+    }
+  },
+  {
+    "company": "Aurascape",
+    "domain": "aurascape.ai",
+    "funding": {
+      "round": "Series B",
+      "amount": "$55M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yXzljM1BWU3JuRjdKbEp2c3pjMklEV19ZVXlHelZPcEZJVFJxZTN3X2RkblowWHFEbm1iUnZUVUF2WUd6UmJxRWNQRWRpMDZheWs1XzBTNUtHLXI0TzMzNmY5OGdFbTU2NzR0dzRBQUVrd2sxZjJWeQ?oc=5"
+    }
+  },
+  {
+    "company": "AlmightyCampus",
+    "domain": "almightycampus.com",
+    "funding": {
+      "round": "Series A",
+      "amount": "",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjNERWhQTFZlRHJKaGVxTC1SMUh0dmxXTnNkTU1vejhJN0ZfY2V2NGNobmE5eW1vZWM5SGEyTHFsVjU5VzYzaDlScGZscjluTFFXWkRTMGhUR3hSemdZSVdHWWx6dDYxRHJFTmNNX3d6Wk1ETVdIbVdsRzJsejUwRTl1YklTNGJYX29ySGJTYWtwdE1nV3g5cFY4SGdVbVI4?oc=5"
+    }
+  },
+  {
+    "company": "Converge",
+    "domain": "converge.io",
+    "funding": {
+      "round": "Series B",
+      "amount": "$25M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnlORWl6T3c3aU9ZLUZqTENjMjZWMDR6OUhvb0FUSVpqTHNrZkNCUEJkWXMzQlpZRUtDU21ya1BXWV90dkhBcnZDT1V2U1dPUThaVkhJQU5VR3ZCSC14ajFJU0p6VWIyMGstdV83UGFmSjNzUXo2V2NaNWZ2UENseEFOS0RONTN6?oc=5"
+    }
+  },
+  {
+    "company": "Neuralwatt",
+    "domain": "neuralwatt.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$7M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMVZ0MmVEaEVVclQ1Q1E3RjVCc25wdExURmh1TXIyNVJ2Qnc1N091REFNV1U1ZU1SVzNwTnYwSnFaM3JTaTFTaEJmbExONE1nbkJ4MWhONlRVbDZlbHd0UllfWF96QWRUQVpNSkNLVjR6OFVKeVRXaU5MUmRhaXVnUGtadjVvdWNLR21lZ2pRQQ?oc=5"
+    }
+  },
+  {
+    "company": "CenterCheck",
+    "domain": "centercheck.com",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$2M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2c4RVFQRUdxUFVsZXVESVQ4ZkJvWEhRNDZ6VXhzWkFUNENKUFJUM19scVEyU0syaGNhRGkxb05CUHNLTC1fVWtqd29BMXlzcGJNLUl6Q1h2S3oyQ0s0bEU0dDFoQW1rODJqUXB0T05OTGxyRElXUkZyRjJBeVMwa2JyRFJydFhIdnc?oc=5"
+    }
+  },
+  {
+    "company": "OliveLabs",
+    "domain": "olive-labs.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tMldPR1NHeUZkTkgxT09WREhWODRuakk1dzU5aFZyT0JJZWE0alRDendFVHNlNWVRTnU5RTYwNU51MnE3U1dWSTZzTkVJdjQzQlpB?oc=5"
+    }
+  },
+  {
+    "company": "Kyoto\u2019s Secondheart",
+    "domain": "secondheart.co.jp",
+    "funding": {
+      "round": "Seed",
+      "amount": "",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGVQSWFkUW1Ob01nVUhmQXhWbkhmcDA4Y2x3ZzVVWHIwc1BvOV9MWGxrOHBONTctNnFaaG93OHM2OFNuUHJkU0ZLRTg4dlVnQ1pIU2RNVng1SGEyUmszdnpqNldGazNDNkR6SlhBaVJFRE5oRWF6WnZLMmxnOE9CeFRoc3BFc3pFZW9hZ0E2dlBGREd4a09nMG13?oc=5"
+    }
+  },
+  {
+    "company": "FaceSign",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$3.7M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmZhVTQtMkM4S2pCLVk0cy1IZGpuMWNGa0lxMEV1QVZ1c3NndVpTTnFybTFOcVpLYW16TnRReWVhTXNXRHk0TTBDMlJOdVlSdWxmbXQ4N3RGZFlxdjAyQ3dtM3QwdjB6cEpVd3hnUVRtNnRSX1dKQ1VFV0ZQRVJpam9RWTZQSXJ5Rnltcy13?oc=5"
+    }
+  },
+  {
+    "company": "Startup",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$41M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZxbFhiQ01YZjlYRUhDb3lVaW9rQ3ZnMDg0aGN5VGhRbDAtc211bEwxaDNkRHJfTnl1NEdWLUFnbHFVM3BzRVlmeEZ6WldtVkZDME04ZGdaNkVnTS14WGJrRk51MUYwSkpfLXpHVWhoS1hsa1BhS2VSU0VYZlBaZUtTVzd6YUpPOWNWemJsam1VcHFBZFU5WjRJSdIBoAFBVV95cUxNTTd6SUJubzRuMl84UFpueTBJWDZXWDR5NmZJWXVhTjczYkhFa0Z4Q2lMMzRyX2JyeW5uby15aGNTaW1iMzVHN2owMkkyQWk0bzFaWUJWV3RUbUJjQlJqN2ozemYwWGZid1BTUmpsTV93RVNvc0Q5MHZhM002VUFDcFZObHpYVk02YXNENGFkQk9PQ0pRaWZ5T2lmV3RqWFIy?oc=5"
+    }
+  },
+  {
+    "company": "JJ&Companies",
+    "domain": null,
+    "funding": {
+      "round": "Series A",
+      "amount": "$3.5M",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWh4M1REcEZ0NHItVkh2aWVhNWdyTUZGem1xcTkzTXBJXzluVDg4cDd5eU01dDFhZnVjcHA4TmZqQmNJLTgzSTNoODBPaXJIVnlIaUxmRGE1NURCaElSUk45OVBhSlpzREkxd2UwdVJkQlBfc2N6TWtGX0YwYnhMY1Z6ZWlOWm96NmV4STgyVUx2ekdIVllzUUJOaGplUQ?oc=5"
+    }
+  },
+  {
+    "company": "Grip Robotics",
+    "domain": null,
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$3M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1lqaDNuMjBfS1BJWTNYSWFpaDBBYXZIMm1DaWs2eGNjQ2Q2QmdmbHdUY08ybk5lanRlQmdmY3AzMXhNRmJ2RllzWGFfR0x6dzBOcDBQSzI1X1FtMWI2SS1CMEJ1VVUzQ3hoYXdxR3NUZVp3SnA5YkJWSEpQYlJPS2lvbGxCdVl1SW55LWlJMFlDUVM5eUJ5RWRQenJuY2JWRk1tblpZVi1ycm5pTUVN?oc=5"
+    }
+  },
+  {
+    "company": "Smirk Health",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "$12M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVNlVnluU0g5QWluT3UtNkE4MFlzRC1fa1ItVVJxMFhXTVc1a0huSkxOU3EtdXR4LXUyNkZmcS00Mm42bDhOem1PeW5ZMk9wVDFtME9QVXI4RlZpaURUNVJyU2NTSjJTeHhtOFJ1ak51X3hNM2pXMXNfdXZZcXM3dWNmV1ZHd1V0eFNaNg?oc=5"
+    }
+  },
+  {
+    "company": "Buffalo company",
+    "domain": null,
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$2M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcFVkeFNOZFBJTmJZUXpUbXYyNGU2N0dEamlQTG5KWU9kTEppVE9KaWFNQ3VtbFlURWtDRUNmRDV2WXVzaTdtVkhkaGVkY3Z5N1ZJanhIc1psRVBlYjJCS3BPakxwYm9BMGxEUGF4QlVHNjAtOXNoMlY4d0U3ZDFaazNwQnR2VGpTeW1SbG8zOU5Md1lhVFAtcFFR?oc=5"
+    }
+  },
+  {
+    "company": "TrueEngage",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "$1.5M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFdfNFR4dE15U3dUYTFXLVhpRjgzM1QwZjFFcUJIQ2doeE5FamhRbEtpLUxQcmpIbG5oN0MzckFneHBZckJac05Yc2RxSjhRdzBtY0U1UVd6RlRjaGEzcWhUc2hRRnBnRS03VmtLY2haNzRBQTNtVlhmUS1ITmZpTTBSVnVwbkdwR1c2eVRrMnVBeVJy?oc=5"
+    }
+  },
+  {
+    "company": "Achromat Corp.",
+    "domain": null,
+    "funding": {
+      "round": "Series B",
+      "amount": "$15M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zaDZJbUpQb01UTFA5SV9QZU9oZm5nUGlfanZFNmJXYzMwZTc5cURNRkVJVFlIZ0xndWNWLWU2Y1pfV2hKRUpUWkwtY3ROZUxzY0Yw?oc=5"
+    }
+  },
+  {
+    "company": "Humanize",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "$2.71M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0wtUmNub2pTYkRvd1o2czIzTHo3NlhMdWxWaVBGRUlBTWd2TTI2b1N5Z3ppbnJhY25NMm1ZSjdrU0M4WVcxUGxuejYxbFdabVBvMXNNRWQ2S3lmX0xEbG51bnhmMGNfeEFvMkVoU2dBd3I3WEtCMzhnc3gyMzRqamw2X04wdE1pUGZndVdtVTFIeVN2MTJUYVhYeWF3blpnd1piQw?oc=5"
+    }
+  },
+  {
+    "company": "Freight Company",
+    "domain": null,
+    "funding": {
+      "round": "",
+      "amount": "$20M",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KV1p6V0FyZFhqRk1YT2xLVjVMZFJibnEtdC1FeHN2T0ktdHpxU2QzNE94ckYwMmZ2alIwd25EaEJSV0hWRlJoa01iY19qSDJfMGd5cUFiY1NEUlpfNlRVdlk0QlFiaFhZOHdJWU9JUWJxcDhHdlRSbmhnajU2QQ?oc=5"
     }
   },
   {
@@ -70,36 +280,6 @@
     }
   },
   {
-    "company": "TrueEngage",
-    "domain": "trueengage.com",
-    "funding": {
-      "round": "Seed",
-      "amount": "$1.5M",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFdfNFR4dE15U3dUYTFXLVhpRjgzM1QwZjFFcUJIQ2doeE5FamhRbEtpLUxQcmpIbG5oN0MzckFneHBZckJac05Yc2RxSjhRdzBtY0U1UVd6RlRjaGEzcWhUc2hRRnBnRS03VmtLY2haNzRBQTNtVlhmUS1ITmZpTTBSVnVwbkdwR1c2eVRrMnVBeVJy?oc=5"
-    }
-  },
-  {
-    "company": "OliveLabs",
-    "domain": "olive-labs.com",
-    "funding": {
-      "round": "Seed",
-      "amount": "",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tMldPR1NHeUZkTkgxT09WREhWODRuakk1dzU5aFZyT0JJZWE0alRDendFVHNlNWVRTnU5RTYwNU51MnE3U1dWSTZzTkVJdjQzQlpB?oc=5"
-    }
-  },
-  {
-    "company": "Kyoto\u2019s Secondheart",
-    "domain": "secondheart.co.jp",
-    "funding": {
-      "round": "Seed",
-      "amount": "",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGVQSWFkUW1Ob01nVUhmQXhWbkhmcDA4Y2x3ZzVVWHIwc1BvOV9MWGxrOHBONTctNnFaaG93OHM2OFNuUHJkU0ZLRTg4dlVnQ1pIU2RNVng1SGEyUmszdnpqNldGazNDNkR6SlhBaVJFRE5oRWF6WnZLMmxnOE9CeFRoc3BFc3pFZW9hZ0E2dlBGREd4a09nMG13?oc=5"
-    }
-  },
-  {
     "company": "This AI Startup",
     "domain": "",
     "funding": {
@@ -137,16 +317,6 @@
       "amount": "$20M",
       "date": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFUxN0tvcnVEejdmS1c2TDN5VFY0OXVmY1pVV0diNDhCYkxZZ1M3c1lKdk00QlZKZnd0MDdlWWZXSDVCYU54VkVhSFN2dmtpbGVmdndTQ0hpYjlEanZNMHFHUVA4OVB6dlhMaGpYOTJick9BaV9qQjJrRF81X3NncnAzY29FNXZQdVlVZ1hMQW5ka3l2NmhaaE9JWlpDamNXRmh0WktMdWpuQjNiUUE?oc=5"
-    }
-  },
-  {
-    "company": "Startup",
-    "domain": null,
-    "funding": {
-      "round": "",
-      "amount": "$3.7M",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5"
     }
   },
   {
