@@ -1,5 +1,145 @@
 [
   {
+    "company": "AgentPhone",
+    "domain": "agentphone.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$4.5M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeURfZHF1S2gxMGNJcWdsc0lRYTVrcDBERkc4WE1ZSldTQzRrSmx1LWlNWWhURTNocnhSNXhBTGk5bkVrcW96Mlp5SlM2TGZyU2JmRXAxRmdDVVJPUVdtWmxUNFNGX1RSRndfLVJJUTFZb0MwS0VTaWxSWnFSNWVHckNGVjVMN3VNMWNsMHJaRjN4dGtaenhIaEd5NElKVzl6MXpucXZkSQ?oc=5"
+    }
+  },
+  {
+    "company": "Solid",
+    "domain": "solid.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$6M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaV9IakRQX1JwWGY3Z1d2ZVRiV1FjU1J2N3JhNVF5OHppSkdWSXpyWlpQOWhlRWV1bkthMEVNZ09PQmd6UGZrTklHWkVvclpCRmJqaGd6OVFiYjV1bi14QnR3VmFqMkdXQlRGc1kwbUhjTTBEamZRb1AyQm1ZRkhzMi1tTHh5c1BDNnV3cTVXbXNBeWU3Yk1rbDhydFBaV2tnS1JMQVkwemt2TTAxdDVFczI0ZG0zRTVYQmxKZS0wVXV3VVlIUlQxLXM2cGxJS28?oc=5"
+    }
+  },
+  {
+    "company": "Effective AI",
+    "domain": "effectiveailabs.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$10M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjdtaW12YzJFa2FyVFlDMnRncmpyUzRockRwamY2UVJhSFNlUFRXNjk1dHg3Z0lfekZnVlpuTllJbkIycVhYY1JMNUl2ZDhVbHFvZzBvNXJycHdPRDIyNE9rSVE2bDZNbnBxT0RGMWc4bWZIR0NtRUQzYjhEVjlNaEJLYi1STE1peUlaVVFyeVBsN2RV?oc=5"
+    }
+  },
+  {
+    "company": "Kello",
+    "domain": "kello.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$3.71M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUluRzJRbktldl82UUR5WFh4RkpPdFRfWjlLRlRFUG8zcGEzS01IWlVSNlZNcmtYRWNPOEpfOXJsTzY4WW5BcHlZdXpHZDlZWmVyS2VnR08yTUw3YTJPb1YzeHFZNllxVmFENi00V0w1Nk9FSDRLdk5qajNWMlVNX3c5cDl4OXBpc093aU1UN0EtbTFsd3JOZDdBSWVRSmd3VENsS0J4Q2g2dDBIUGM3Qw?oc=5"
+    }
+  },
+  {
+    "company": "Nirvana co-founder",
+    "domain": "effectiveai.io",
+    "funding": {
+      "round": "Seed",
+      "amount": "$10M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDgtdldSMmNYVG11M1oxWGt2ZEpUamhxOWI3Mzhwa0daTVpsUGpKUV9lSEZPeXJMQV9qZDB2S1AtS1ZzZVpMNlR1LUc4ektJNnBBeVY1TFlMRUpxcDRRM092bExPMmFJdmgzeU5JcGZ0TmtKR2RFSDVJQWJEejIxOWJadU00T3cyWnlOZTVTT2ZiaHNJWVE?oc=5"
+    }
+  },
+  {
+    "company": "Crux",
+    "domain": "crux.com",
+    "funding": {
+      "round": "Series C",
+      "amount": "$100M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFFYeW93cDQ0LXRJa0dyY2JpVDNROURzVElhNjdxSldqX0k1d1plWWpqRDNCamgxUVNJYXF2WUlmSWxjZmU5b0twX3pOSVkzTUR0ZGFUeklLRWd0VlU0Q1k5Rkp6ZVFESDVrdVBPNFRFaHZ3eVl5Mk5Zd2NFc2NPTjFBUHcyMHVtbUlsNkp3?oc=5"
+    }
+  },
+  {
+    "company": "Andrew Ng-chaired Kira",
+    "domain": "kira-learning.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$35M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXYzdmdXVkppN3ppV0NoOWNBVXdzcHZoVXJxaGtocjlOOGhHdktKMS1PMGFzXzRXb1pHdl82azBlb3E1b0pXQ2N0V1NjdDJOTDdOUF9RbnV0c0hVSlhETlZaaFFMWlZOb0twd2twMml0T2diQzJIdUl4bV8xZG5sZXU3MnpER2NnWkpYeG9iX2VzWlZT?oc=5"
+    }
+  },
+  {
+    "company": "Topmoon",
+    "domain": "topmoon.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkxUVWFQSENSQzF0RVQwcDViMEpvb2hfdHdaSVRNd3UyMTl2MllLb1g1cWtvNlROQjJxTzV5RGVSX0lZellBV2pLN0FaWDBLbERZZzI1TzQ3OGZDbkNnZHltVGROVldSckd6UTB2RGtLbWxXcktMYWRxQnhWWVpxclkwMXRNeFprU1FvX2ZR?oc=5"
+    }
+  },
+  {
+    "company": "Vertical",
+    "domain": "",
+    "funding": {
+      "round": "Seed",
+      "amount": "$15M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXdGTTJwcUZzb2hZejlHS0NQd0hxTTQ4TmpabEhybWNhSEQ4QWNzZE5Qd3RiUW9ZME50NlNkZ3B3OTJpU1RLSE5Tb3RHbWFaTzlyZXFVQzR1ZWpSa0FsSWlvTm9CT2VSRDNNUFg5bF92d1lZckFockR3dmlOSEtrbHY5TjBQaWpm?oc=5"
+    }
+  },
+  {
+    "company": "Persim Labs",
+    "domain": "persimlabs.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$12M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5"
+    }
+  },
+  {
+    "company": "Tera AI",
+    "domain": "tera-ai.com",
+    "funding": {
+      "round": "Series A",
+      "amount": "$16M",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3dCb2FDY1hjQVZlcUZrbnNBNWZjcW5kdHRJc3pwamFLa2hWS1FqVDZoQk1sUlBuY3FBV3hZMncxVW9wd29FYkR1QUN0SVVJRjhVZE9BVEFsTTlkTzVSZHFBdGw4RThWaXpPRzJHbHFtTG5KMjBZaERreTIwejFlUVRFRnVpTW11VlF0djFBY25tb0ty?oc=5"
+    }
+  },
+  {
+    "company": "PhiWorks",
+    "domain": null,
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$2M",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdDVXN3BoNWR6bXNjZVJaTm1hZGtaeFY5NE9zMmJZa2thQzhKMElSTHFwdWREcFFRVHV1Mm12clFxQTR0cy1ibTB4T3JaZEtGV08wMzRpanVQSElwQnlFbEhIdGxSNC1Ic3hCRGlUUFg0aTJZajFwZTVVdWxOcEFyX0ZXUFNvVFp2bGxQWUloU21xY2M?oc=5"
+    }
+  },
+  {
+    "company": "Manifest",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "$60M",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbTQ0MnZ0VHV1RmN6d3FXS25rNGEzQ044OE9HQUsyVnRHWnNYSnNlaUxWOWZZcmJ6NWw1aWRDSlZ5dEE5c1dZODByeE5vVWFEVnFudkFHR09OTkhHTENKTEZ0bGdRTU9GaWhKaFZnYUdPb3d0WVBEcFc0cGpkSWdVQjl6ZFdRYk5oNFgteEZINjFEWTU1cVdOOEd5UQ?oc=5"
+    }
+  },
+  {
+    "company": "TerraFerno",
+    "domain": null,
+    "funding": {
+      "round": "Seed",
+      "amount": "$15.5",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXJYNktKZGJmTHNlQkltQkJwQmlZNWJwdWx2eWNpeE1UUk10UmJEdTBLLTVJdTRFMkNZZnJPam9uUUJZdm1UaVM4UVQtUlNmYTFkRVBnRll2SVN1UTN3NzNNMnFTY1JrZEJjeWhVZDlEdXZjUkREY1E5TV9zbHY1VklVR0hWNm0zVkZPTXZtbnlwWm8?oc=5"
+    }
+  },
+  {
     "company": "Doppel",
     "domain": "doppel.com",
     "funding": {
@@ -77,16 +217,6 @@
       "amount": "$55M",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmFxamVHZFBXdkk4OE5ycGdvbXY0amtlU2F4Y0dKVy1lT1ZQNEd3akNCTW5WNlkteDhXYVJpU1c0cmJYMDRSZkQ2SWlMaDBMelJSUlJuWEk5ZXdUZU94ZHhuQjhNMTdfSjE3LVA4TjdSY29tbE1tSkJ4TXdiNTZ6alh4aWdma3NZZ0NsdXRMLThTQUx4aGc?oc=5"
-    }
-  },
-  {
-    "company": "Tera AI",
-    "domain": "tera-ai.com",
-    "funding": {
-      "round": "Series A",
-      "amount": "$16M",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3dCb2FDY1hjQVZlcUZrbnNBNWZjcW5kdHRJc3pwamFLa2hWS1FqVDZoQk1sUlBuY3FBV3hZMncxVW9wd29FYkR1QUN0SVVJRjhVZE9BVEFsTTlkTzVSZHFBdGw4RThWaXpPRzJHbHFtTG5KMjBZaERreTIwejFlUVRFRnVpTW11VlF0djFBY25tb0ty?oc=5"
     }
   },
   {
@@ -187,16 +317,6 @@
       "amount": "",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT3U1blRMeExWd1MtaWdnVG95WXZWYTZtQUdIZ2h1UUR2WDRBUDlQM3paNXlUeU9xS3gxekVxN3BSc3BIOFBmVnI3RTgxSXBMTk9QX1RYc2oxUzBHLWRGeG0tOWVsTXRMVVk3dm1XTTBydl9lT2JjTFh1RG90YnZXVEY2LVl3azl0dDE2MnJUMC1HSl9SeHJFbUJQNVI0RURyTGE3a05DVkFDbUVUMHBxdGZsSE5xQlNOODN4ZEJ6dl9oOXdSUVFJWnF3d9IB0AFBVV95cUxNSGFSOU1CV0ZuNVBLWWhwZmxSMXkzVGpRUEpSV3NlTmV3UVVISm8xWEwzeXBaS3VpWUtyNG43aEtGUzB4SmQ2STg5dW9xblJBaDB4bHZsbGlma3NkMUt3am5wUlNHRUlaVUh6YW4tZkJUbWhjU1FScWVVSnRES2ExWE03MExlMUtYY25OV2FNeEdGOTdMY0lSbkNBYW00VXZEZ0x4TXhXWXVBYnFwTXA0YW16OXZ0cGRmbGE4dTlpbk1ZSFpQSkRTbExCOHNTTnlj?oc=5"
-    }
-  },
-  {
-    "company": "Manifest",
-    "domain": null,
-    "funding": {
-      "round": "Seed",
-      "amount": "$60M",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbTQ0MnZ0VHV1RmN6d3FXS25rNGEzQ044OE9HQUsyVnRHWnNYSnNlaUxWOWZZcmJ6NWw1aWRDSlZ5dEE5c1dZODByeE5vVWFEVnFudkFHR09OTkhHTENKTEZ0bGdRTU9GaWhKaFZnYUdPb3d0WVBEcFc0cGpkSWdVQjl6ZFdRYk5oNFgteEZINjFEWTU1cVdOOEd5UQ?oc=5"
     }
   },
   {
@@ -677,16 +797,6 @@
       "amount": "$20M",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmJhcXVIV1JSb1JmVmc4cU5qY0RDSEZrT0lTazdtbktUNmxvQ0RrSWdwd0ZsWU5ZYnU4a21RcVotWTNkVjladlBidGdwV2RrLTRUdm55WThsaGw3X2E4S2xnTkNJUUNxMjdDN0VHdHd6VGpvQkRhdk9oaWcxak1VZnJSUVRyUTJPUTBrZTNENWp1OEpjVW9ubzlTb29ybngzT1R3X2hVVnZET19mR0t6NG43Umg?oc=5"
-    }
-  },
-  {
-    "company": "AgentPhone",
-    "domain": "agentphone.ai",
-    "funding": {
-      "round": "",
-      "amount": "$4.5M",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQQmdjWUpMcGNNTnVrTUF3OVJuNmlMTndmNHFwb1VmN2JMNDV3d0U2SVd6M1ZKdjJsaVo1cXhoblJQT3FOaWdwQmlrMmswWE1HUHZKX3Q2Mk5wTkxuelBFQmpwN3B5b0JYeE5Vc2hSUV9XVGQ5TUZzS0g2cVh0bHM?oc=5"
     }
   },
   {
