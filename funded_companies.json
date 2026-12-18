@@ -1,5 +1,85 @@
 [
   {
+    "company": "Crux",
+    "domain": "crux.com",
+    "funding": {
+      "round": "Series C",
+      "amount": "$100M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFFYeW93cDQ0LXRJa0dyY2JpVDNROURzVElhNjdxSldqX0k1d1plWWpqRDNCamgxUVNJYXF2WUlmSWxjZmU5b0twX3pOSVkzTUR0ZGFUeklLRWd0VlU0Q1k5Rkp6ZVFESDVrdVBPNFRFaHZ3eVl5Mk5Zd2NFc2NPTjFBUHcyMHVtbUlsNkp3?oc=5"
+    }
+  },
+  {
+    "company": "Ellipsis Health",
+    "domain": "ellipsishealth.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$70M",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UWWFJLV8xQ2xjSHFUb2dHZnA5bUlXMXdNdWZoc3prdDZGMERuOHpWcjdXUk81T2l2Q1h2bDY1b0V6dzctSU9kaHYzRFNJNEdtejRV?oc=5"
+    }
+  },
+  {
+    "company": "Andrew Ng-chaired Kira",
+    "domain": "kira-learning.com",
+    "funding": {
+      "round": "Series B",
+      "amount": "$35M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXYzdmdXVkppN3ppV0NoOWNBVXdzcHZoVXJxaGtocjlOOGhHdktKMS1PMGFzXzRXb1pHdl82azBlb3E1b0pXQ2N0V1NjdDJOTDdOUF9RbnV0c0hVSlhETlZaaFFMWlZOb0twd2twMml0T2diQzJIdUl4bV8xZG5sZXU3MnpER2NnWkpYeG9iX2VzWlZT?oc=5"
+    }
+  },
+  {
+    "company": "Plutas.ai",
+    "domain": "plutas.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$1.36M",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdThpb2JVWng5bGV2dW5RZnpGTTBuNmFWM1dybHpWMHlKNURtZFpVVEdfZ2l6NFZCVnZ3RWlZc2w3ZzZNeFJUMVAybktsQTRrUXZsOVQxRkQxcGNNNVJzcW14aFkwS25MVG9tSllVREp4QTVKQ2kyZlBnTlZtX05KcA?oc=5"
+    }
+  },
+  {
+    "company": "Sablefell",
+    "domain": "sablefell.com",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$7M",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1NPRG9NZXM2Z1VLM2JfdDZvdVFCMVFxSXBFT1pPNTExdTNfWnIwblhkTW9ybFd1MEg4UnlLR0ZQOVREM1F6YmV4Ul9Lbk5VUjNVSTlaNFQ5TVl3NzlNUE5TY2NRQXIyTDlLMGU5QWxleDdFWnNXWExncncySHd2elR6aw?oc=5"
+    }
+  },
+  {
+    "company": "Vertical",
+    "domain": "",
+    "funding": {
+      "round": "Seed",
+      "amount": "$15M",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXdGTTJwcUZzb2hZejlHS0NQd0hxTTQ4TmpabEhybWNhSEQ4QWNzZE5Qd3RiUW9ZME50NlNkZ3B3OTJpU1RLSE5Tb3RHbWFaTzlyZXFVQzR1ZWpSa0FsSWlvTm9CT2VSRDNNUFg5bF92d1lZckFockR3dmlOSEtrbHY5TjBQaWpm?oc=5"
+    }
+  },
+  {
+    "company": "Fonder",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$500K",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LeGR2eDVmSnozbVVkWndyeDZ4YzhyMTc0RDNocVJxU3pKTUhKZ1dqMzVpSXNrTlZyazhqMExhS3lWN1RtcUpwUWVQQVpHMFdCa0lQU1FBbnp2SnZYekRGWVJraDBhMkZfOVVlZktjcUh6Z2VlZHFhRVR2a09BUdIBgwFBVV95cUxPT3c4Y2U5VzJsRVZlNnZTWE1iblNVRndIdnVCcC1MLXozQW9yUWhwWXMwVEp0QU91UDNvaEd0eEJDR0FGZmo1RXJyaEFOYzI1X3RlWmZlVm9KUlpObmJ6ZDhzZFctb2lsRG5vLWhsWlVYNldqb1B4dGNEOWRpYnJmTXNSbw?oc=5"
+    }
+  },
+  {
+    "company": "Sun-care brand Summer Universe",
+    "domain": "",
+    "funding": {
+      "round": "Seed",
+      "amount": "",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSGk1NVFFVGdnM1h2eXh0WXhTVElQb3ZKQUtWRUdFaFRFR0xVVGc2d2tOUFJzcE1mdlpTenN2Q3NlMzBPVmlaX3FheFptQURGSWpjclBZeE53RGJIcFpKQ2YzcWQ4b0FIcEFZR01hRHVuU1BrcUFLVVJTUkpzYVhncGdBZ1hDS3VCa3JacTVfZHVRYUp0MFh1ZG1RRQ?oc=5"
+    }
+  },
+  {
     "company": "AgentPhone",
     "domain": "agentphone.ai",
     "funding": {
@@ -50,26 +130,6 @@
     }
   },
   {
-    "company": "Crux",
-    "domain": "crux.com",
-    "funding": {
-      "round": "Series C",
-      "amount": "$100M",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFFYeW93cDQ0LXRJa0dyY2JpVDNROURzVElhNjdxSldqX0k1d1plWWpqRDNCamgxUVNJYXF2WUlmSWxjZmU5b0twX3pOSVkzTUR0ZGFUeklLRWd0VlU0Q1k5Rkp6ZVFESDVrdVBPNFRFaHZ3eVl5Mk5Zd2NFc2NPTjFBUHcyMHVtbUlsNkp3?oc=5"
-    }
-  },
-  {
-    "company": "Andrew Ng-chaired Kira",
-    "domain": "kira-learning.com",
-    "funding": {
-      "round": "Series B",
-      "amount": "$35M",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXYzdmdXVkppN3ppV0NoOWNBVXdzcHZoVXJxaGtocjlOOGhHdktKMS1PMGFzXzRXb1pHdl82azBlb3E1b0pXQ2N0V1NjdDJOTDdOUF9RbnV0c0hVSlhETlZaaFFMWlZOb0twd2twMml0T2diQzJIdUl4bV8xZG5sZXU3MnpER2NnWkpYeG9iX2VzWlZT?oc=5"
-    }
-  },
-  {
     "company": "Topmoon",
     "domain": "topmoon.ai",
     "funding": {
@@ -77,16 +137,6 @@
       "amount": "",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkxUVWFQSENSQzF0RVQwcDViMEpvb2hfdHdaSVRNd3UyMTl2MllLb1g1cWtvNlROQjJxTzV5RGVSX0lZellBV2pLN0FaWDBLbERZZzI1TzQ3OGZDbkNnZHltVGROVldSckd6UTB2RGtLbWxXcktMYWRxQnhWWVpxclkwMXRNeFprU1FvX2ZR?oc=5"
-    }
-  },
-  {
-    "company": "Vertical",
-    "domain": "",
-    "funding": {
-      "round": "Seed",
-      "amount": "$15M",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXdGTTJwcUZzb2hZejlHS0NQd0hxTTQ4TmpabEhybWNhSEQ4QWNzZE5Qd3RiUW9ZME50NlNkZ3B3OTJpU1RLSE5Tb3RHbWFaTzlyZXFVQzR1ZWpSa0FsSWlvTm9CT2VSRDNNUFg5bF92d1lZckFockR3dmlOSEtrbHY5TjBQaWpm?oc=5"
     }
   },
   {
