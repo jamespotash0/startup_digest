@@ -1,5 +1,15 @@
 [
   {
+    "company": "Sterling",
+    "domain": "histerling.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$30M",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3BGTkcyekFmSE45eUxqSThfclRDai1vNGdLalpGVllscmlUdDA4QkpSR0NFdXcwMXUxWmdpVUhiODV1QkN2TGRNU1JFS2F0YmtIcWdVaGtBZjNVRy1qeUUwWUxpdkp5SnhlU243ZmlQbElwU2phUGtwcWJmSU9vRXgyU1RvdGlqdG1QQUtuY1NIOHhtOXBYWWlJcDBPTUVwWHBHZVdHdDdEQQ?oc=5"
+    }
+  },
+  {
     "company": "Bangladesh-Born Founder\u2019s AI Health Startup",
     "domain": "ellipsishealth.com",
     "funding": {
