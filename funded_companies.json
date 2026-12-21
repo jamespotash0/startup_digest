@@ -1,12 +1,72 @@
 [
   {
+    "company": "Earendil",
+    "domain": "earendil.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$25M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM19DZTFnUFppRW5RMDhON01veUdUS3lNOEs4dzgxblJyaFRYUm9OYy1QUmZ6al9qY1E2aXByVGNSd1R6MzF3SVUtTmhFaTdHZm9fZURQZC0yZHU0aTc3VUs1dEFOdTdMWVRiNlhKemtGb1hVUTdQVnYtZmxDQm1Bc0lPbnFrck5DOThWQXF0WUYxV1Zxd1l3bHM0eGRKUQ?oc=5"
+    }
+  },
+  {
+    "company": "Colombia's Motai",
+    "domain": "motai.app",
+    "funding": {
+      "round": "Seed",
+      "amount": "$110M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGFQWlg4N3NzMnhfa0lTR2lpX20tb0F0RVIwVmVuQUdGLVVKbTJGUXNqbVlGRXdJN2ZoNFBBa1AxX2RtWms2Z2stYmR2eWtOR1hiNFJrRnowNlVtUzVCamFta2p3QXdXZjFqX0FYS205SUtqdWVqTV9oM2swVUZNdTE5SVlqejZyWklxNjhGMGNwNTRiV0ltZ1dTWVM?oc=5"
+    }
+  },
+  {
+    "company": "Rapidflare",
+    "domain": "rapidflare.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$5.7M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbEpUV2ozcWxGTW9qRWhwUTF4czdYX3BqS01yX01vb21SNVYwa0tXSlNQenA2a3dpbXNxc1hrRzlxWEZveGtUVVBGNXVNSWJENTJYbUp1V3A5cDdGUGVJaHdrMVBSUUtxQmhNTVQ5bmlNMkdNSWNXSGFIZFR2a3VPcGFzUC1rcE1KM1JHdlZucWFSemlFMWFsSzVXbUQ4SHZDTzBRaHRGX1NqdTJYMEtTTXZreGJRZTdQ?oc=5"
+    }
+  },
+  {
+    "company": "Desert Ant Labs",
+    "domain": "desertant.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$23M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMDVrVkZsVUtRQ3E5MlVqYXZzbkpFZTlrZzVhQ3ZsWGhhVGhhZWxSUkt1bVN0WDVlMWVrZmk4YXlzdmxROG5WTFNqQUk2QnljQ20xTEQzV2ROR0tzUldJeGE5SjVUalJwSG1hTElEc1ZDZWdRcVdzTnFsWEtSX1l1TXZsZkUtYm1rUDhFRzIxdTlmMGNmSENBMGlweC0zaUxpc3E4OElXZE1CcURmSEppT2RGdVNGaHl1cG1waWhZRGlraDAzODhEcS1UeFBSLS15bV96UTNORnNOSkd4TGdTUTBROXA?oc=5"
+    }
+  },
+  {
     "company": "Sterling",
     "domain": "histerling.com",
     "funding": {
-      "round": "Seed",
+      "round": "",
       "amount": "$30M",
-      "date": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3BGTkcyekFmSE45eUxqSThfclRDai1vNGdLalpGVllscmlUdDA4QkpSR0NFdXcwMXUxWmdpVUhiODV1QkN2TGRNU1JFS2F0YmtIcWdVaGtBZjNVRy1qeUUwWUxpdkp5SnhlU243ZmlQbElwU2phUGtwcWJmSU9vRXgyU1RvdGlqdG1QQUtuY1NIOHhtOXBYWWlJcDBPTUVwWHBHZVdHdDdEQQ?oc=5"
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0JEaTVLNzNBQWR0NTJEcG9XcDVzQk1kZmQ5SFJNcUhDZUpicExSNk05YzJEN1dzSFo4Z1JMV29sV196V3BBSVByT00xWUU5NUV1alBFRzRsbU5GQ3pBUXhRS2daSlE0MjNlXzRreXIwUHlDOHZuemlyS1BCX2REdDdBdw?oc=5"
+    }
+  },
+  {
+    "company": "Fonio: Austrian AI Startup",
+    "domain": "fonio.ai",
+    "funding": {
+      "round": "",
+      "amount": "$30M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNTZFZlVDVWhIODA5MEJ2b1Nfc25YbnhLTnFzNzVZbXU3Vk92dUgwalVQTVNPT2ZjeHZHWkJUeFpiQVNrTDRVTkJyOEJsOEdkWWpPdDZ4NXJNSlJGMTJxMlZ1REJHLWJYdE9RY0xWNXlROWJLcFRHYQ?oc=5"
+    }
+  },
+  {
+    "company": "DALPHA",
+    "domain": "dalpha.so",
+    "funding": {
+      "round": "Series A",
+      "amount": "$35M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaMlhNdjlXM0IwYkRJTTZLOHlGVnU2c2dSdjkxN2JjVlhKVEpnT0VKYm5YeHRfZUtFRldEd2h4Q19uNnRHamFYOENxTmlvUDEyVDBhSnBnVGM?oc=5"
     }
   },
   {
@@ -237,16 +297,6 @@
       "amount": "$6M",
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aZFdhSU5RUWNRQWt2aDRWSncxOUhtcy03dVJKOVhpYWhUN3EzYWhtX3dHb3VJU29zQVV2TXlkMUNuUHhCcVUyeGJMblY4cThkNVI4?oc=5"
-    }
-  },
-  {
-    "company": "Rapidflare",
-    "domain": "rapidflare.ai",
-    "funding": {
-      "round": "Seed",
-      "amount": "$5.7M",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFVKWTFXMkJTMmxGTFZOQ1pkNjhJdGs0ZE5CeU5JcTMwaVJqckI0MjFrZTNvWml4bmV6SG9YcnNxWThVcTV2ZXM4dklKV3MwY0hsblQxNGxkaGNQY25OaVNvejhQSWlKRFdEQ3o1TU1wUzFFc055cHN1TWthcnJXYmgxa3BiSjZrdVhKWA?oc=5"
     }
   },
   {
