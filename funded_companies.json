@@ -1,12 +1,52 @@
 [
   {
+    "company": "Serbian Petrichor AI",
+    "domain": "petrichor.ai",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2xDLTJPUkMxVTN3Uk1nQUF0YklPendVQnRwQ0JobkU3c3hkeXZNU29GXzVscVBFRkRVWW9Ga3BoVkI4YnZ2OXEtRE9wdmRab3daaDhnUUUyVm4wSnpTZmw5SEk3elFiT2F2N3R0U21iR3huMjk3TWRyUFF4RmZzYndHb1hYR283NzRTRURxbVpHRnFk?oc=5"
+    }
+  },
+  {
     "company": "Earendil",
     "domain": "earendil.com",
     "funding": {
       "round": "Seed",
       "amount": "$25M",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3pST0xFSWg1TjBtQ3kxS181QVlDb2J3Rnc3V1pjRXYxTjBBeG5OVzRrbElfR1UtbDRtREZudFZESmo1Y2Z6QmhMWHFCZi05ODVVNFhvdW1mUlpTOXIyWS1CYUVXQ19EbDJZMVM0dS11d3dKX3BsaDlzTjIyZVU3eHlvVldlQ2xpWHdHY1hTODFDOHVHdXdxV2ZTb2Y?oc=5"
+    }
+  },
+  {
+    "company": "Serbia's Petrichor",
+    "domain": "",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYU9BQXZveGtRN3J0cll2elBFWjVTMURndW1wVEVtVk50bGhfYnZJOGJDY0NUVk8yYXZJMlFjd2ZuOFF1VU1GWG1YeUZPS0w2MVRYY2RraTdqb1lPUXAzZEVWTkE4Y3kwci1wNXJBcVZDUzFidC1pUE5SNk1SbW5Lakx0RVB0bmZxOXdodS12OFFodw?oc=5"
+    }
+  },
+  {
+    "company": "Byzanlink",
+    "domain": "byzanlink.com",
+    "funding": {
+      "round": "Seed",
+      "amount": "$4.7M",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMmllTVMyaGluVTFrbkg3TVlGRW0yYnpBcHFDaGhEMlVoR1dveU83a0E1bjRIY0dnYXZYaGJaMi1rak4yeWppWDMxQW81cUlFdWV6TEQtcmZVc3BqeVlqdlJyemtWZ3BJM1QxdWVSMFRRbHBrWnN2NHJMd2g1SFNKQ3RvQ0NQaE5QMUNJVXpMMmJKd19KT2JBQXpDMUhvUTc0blFVZm1mNnVVeFVPN1hB?oc=5"
+    }
+  },
+  {
+    "company": "Dalpha",
+    "domain": "dalpha.so",
+    "funding": {
+      "round": "",
+      "amount": "$35M",
       "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM19DZTFnUFppRW5RMDhON01veUdUS3lNOEs4dzgxblJyaFRYUm9OYy1QUmZ6al9qY1E2aXByVGNSd1R6MzF3SVUtTmhFaTdHZm9fZURQZC0yZHU0aTc3VUs1dEFOdTdMWVRiNlhKemtGb1hVUTdQVnYtZmxDQm1Bc0lPbnFrck5DOThWQXF0WUYxV1Zxd1l3bHM0eGRKUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3ZSZzZzTVpsMTlnX1RjOERUVkJQQnFfYzU5cXBvdnpncXpGOW5lRVdjOUJ3SlNOdUNxZW1saWw5Vko4bFVmSUVXcG9MeFlfWjNNRU1zcE1ibEJRenZSTGdSWFZpYVVxWXFwX2tIZk04Q0poV2NnMDFmcFl5U3JTaFhhLUcwU1VXV05JM3VfTGE1RWxLUHVyVTFZaldvVHc?oc=5"
     }
   },
   {
@@ -57,16 +97,6 @@
       "amount": "$30M",
       "date": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNTZFZlVDVWhIODA5MEJ2b1Nfc25YbnhLTnFzNzVZbXU3Vk92dUgwalVQTVNPT2ZjeHZHWkJUeFpiQVNrTDRVTkJyOEJsOEdkWWpPdDZ4NXJNSlJGMTJxMlZ1REJHLWJYdE9RY0xWNXlROWJLcFRHYQ?oc=5"
-    }
-  },
-  {
-    "company": "DALPHA",
-    "domain": "dalpha.so",
-    "funding": {
-      "round": "Series A",
-      "amount": "$35M",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaMlhNdjlXM0IwYkRJTTZLOHlGVnU2c2dSdjkxN2JjVlhKVEpnT0VKYm5YeHRfZUtFRldEd2h4Q19uNnRHamFYOENxTmlvUDEyVDBhSnBnVGM?oc=5"
     }
   },
   {
