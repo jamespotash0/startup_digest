@@ -1,5 +1,55 @@
 [
   {
+    "company": "Farmevo",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$4M",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzZSbExUOEQyQXNXZDQzRGtIQUN6V0tOa1R2YUFwZTVhbUdNaWZjcjh1aV9XSVlRaTltNkZCdHlSTDQ3bThqdTQ3dURYQmdqcmREZHBPdlI4RjBlOFB0YzhXNVBwVFBVd0QwRGlzcERlSG9NM01JbHR5cWU0SUhiVl9hMmp4Ymd4TDIzVU9TQ1dvZTd5ajhlcTF5Q2hRVHF2WUE?oc=5"
+    }
+  },
+  {
+    "company": "Startup",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$2M",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckpIZVVXQXpDWklMZi1ZNi1ZNU91UXVEUGxTOXVFdmY4QVZNTjBXVDE1VVNiOVM2MGYxUmpadWstaVVrTE1UbVAyMkRENnhQQVg1bXFjQVcxR24yaS1aUURXWGk1aTJpR0V5QzI4NnAtc2UtN0lFZzk5N196cUxvQzl0SEpsWkJfX3FxS3AtWjBuQ3pjbFlidUE5Yw?oc=5"
+    }
+  },
+  {
+    "company": "Pakistani-Founded Farmevo",
+    "domain": "",
+    "funding": {
+      "round": "Seed",
+      "amount": "$4M",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdnVZalRmRjFWWGF2d1VQVENoTW9MbkJEXzhRS01jX3VDS0FsWFpvdUNLUllvd2dUdnVnVnpSdzV4RUtCSng3TVJTaDhmckUyNDFYandvT2dTVFBZbmtOUHFIQW5VR205VXJRc3UyNXJhOXJqaXF6OG1EMHlzTW9tOGtGTEl4UWw5NVVZ?oc=5"
+    }
+  },
+  {
+    "company": "Zoomedo",
+    "domain": "",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "$350,000",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0Z5UUcyZEhuV09kQWxJOU9MNkdWaXpSalB5TTZWWVB4VFoxWXY1R2ZTeV80enFSaDV3OXdWMFVaOEZmbUQzRFptYlRnVVNPM3VQOWdPWk5MaEF0TzdZZ2ljRjFjMFNvX0RZZEFYT3hEZDNHMEtFVWtsbDZLdWp2a2lXUlhodnMzN0NqdTlya3BxN1hoNWxnQmVDQVM0eUdoeW53QzQ0SGZRQQ?oc=5"
+    }
+  },
+  {
+    "company": "Seattle startup",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$2M",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1FXTFlONGJtTVBIZkJCYW1jOHAzRWJPR18zU3diQU9GeE14ZGUwd2RWT09BREpscUlZcTNZVnZYNkRWbXlTZTBhdFBPY1hIVGxGNktKWHRBSlo1ekR0VURwRlVPaHl0UXpYZkFEV2FSdFlpb1JURDZnY29BZ0JWU2NtOXgxTTduanJ5WFlkclpsOGV4Slh4ZFhKUUI5Y1ZUYU1heQ?oc=5"
+    }
+  },
+  {
     "company": "Serbian Petrichor AI",
     "domain": "petrichor.ai",
     "funding": {
@@ -610,16 +660,6 @@
     }
   },
   {
-    "company": "Startup",
-    "domain": null,
-    "funding": {
-      "round": "",
-      "amount": "$41M",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZxbFhiQ01YZjlYRUhDb3lVaW9rQ3ZnMDg0aGN5VGhRbDAtc211bEwxaDNkRHJfTnl1NEdWLUFnbHFVM3BzRVlmeEZ6WldtVkZDME04ZGdaNkVnTS14WGJrRk51MUYwSkpfLXpHVWhoS1hsa1BhS2VSU0VYZlBaZUtTVzd6YUpPOWNWemJsam1VcHFBZFU5WjRJSdIBoAFBVV95cUxNTTd6SUJubzRuMl84UFpueTBJWDZXWDR5NmZJWXVhTjczYkhFa0Z4Q2lMMzRyX2JyeW5uby15aGNTaW1iMzVHN2owMkkyQWk0bzFaWUJWV3RUbUJjQlJqN2ozemYwWGZid1BTUmpsTV93RVNvc0Q5MHZhM002VUFDcFZObHpYVk02YXNENGFkQk9PQ0pRaWZ5T2lmV3RqWFIy?oc=5"
-    }
-  },
-  {
     "company": "JJ&Companies",
     "domain": null,
     "funding": {
@@ -1127,16 +1167,6 @@
       "amount": "$4.2M",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT25OZTU3Y01vcGlYN0xqU01jNV9QNEpETzVlaHFrbkZRZW4zNzZyOFNmUFlFSVBjZ0lsRnlBcWowNzFQYWFfTWZWNk90Q3RvVWtrSUVPS3UtZk8xUFVHUlVaMTlLQXNYeGV3X1R0Z05zQ1RMUE9DM3E0SUl2enRYUUczRUdLZEVDNnItaS1oVWJoaGFCTmswcDViUGdDNV85d3c?oc=5"
-    }
-  },
-  {
-    "company": "Seattle startup",
-    "domain": null,
-    "funding": {
-      "round": "",
-      "amount": "$6M",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDV2R09SeEVwWEtpSTJqMFZyUVE1b1Z0bWhUOUNYQTdzaG8yUmlfYkdsR29veE92Z0Y2WnNTNzRRNWxoWTA2WUd5cE53WEIxcjBxNjlMRGxWV3dGaDR5d1hVWTF3ZWJfcjNDSUlueUJsbnB2VGF4cHgwbEhJQTVqbE1vZ2h0bVg4SXEwVDhpSERDOXFQc1BqeGN1bGcyWE93SmRzQw?oc=5"
     }
   },
   {
