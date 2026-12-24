@@ -1,5 +1,25 @@
 [
   {
+    "company": "Lyyli AI",
+    "domain": "",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YNUI5eXZQV2ZBdTlfVkJmX2NMeTVBYlRoMmY1Z1FZNXNScmEzOWE0N1NKcWQzT193Rm5wdG0tVVV6d195Z2NsU1IxdURSSDBwVmE0NlBaUl9RZ1NLcHFvLTBkNzV3Q2ZO0gFoQVVfeXFMTlg1Qjl5dlBXZkF1OV9WQmZfY0x5NUFiVGgyZjVnUVk1c1JyYTM5YTQ3U0pxZDNPX3dGbnB0bS1VVXp3X3lnY2xTUjF1RFJIMHBWYTQ2UFpSX1FnU0twcW8tMGQ3NXdDZk4?oc=5"
+    }
+  },
+  {
+    "company": "Ledig",
+    "domain": "",
+    "funding": {
+      "round": "Pre-seed",
+      "amount": "",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUXNQMWs3WnJHZHJXT2RBc1RZeE16Q3p6UEhENTBuVFdSeE1xZDlYdEFPa1pUelVIWW5aa2tDOWozU3RPUzRnOS0td1poOG1pR2xGZlJ0LUs2akg1UmFsUG56UlJ2d09mMUdtenBockFyaFVkRDNobE84aGlDRGM4YzlvcEtnNE1mcUhneUotalRnb2UyLWc?oc=5"
+    }
+  },
+  {
     "company": "Farmevo",
     "domain": "",
     "funding": {
@@ -2220,26 +2240,6 @@
     }
   },
   {
-    "company": "Matters.AI",
-    "domain": "matters.ai",
-    "funding": {
-      "round": "Series A",
-      "amount": "$12M",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQllPQnp3SG4tWmFRbVRZWXo4d0xyeFpPeC1sWjlOa2NTTEYxeUVqekxIaGZZTWwwYmJ1ckJGZ0ZBOHptVG5EaVllRmdFanBlaVI3VmF6ekwwYjhXWERUaWRmWGxiQ0t2RkQwVmp1VmFMWEZ4TW9XcE1PeG9jMEx2d1F4dS1jaWZXWWhqSzBvVDVRbDVVZWdQSVZIeWVXQ2lWQzBGa3NneWZmWnNXZ0VMREw1MU1nMTg?oc=5"
-    }
-  },
-  {
-    "company": "Sierra",
-    "domain": "sierra.ai",
-    "funding": {
-      "round": "",
-      "amount": "$1.75B",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pS1lWVVNlSjZiTEZNZDNmeFpFS0x5TFo3dEhQNzZPRlRWb1Jodkk2OHFPYU1zdEpDdWhFZDFCS3BWaEpVY0R5SC1Ic1BSMTByc2tuejllTmF3YjBKUE1RQzdVRGh1RUJ0MG82a2MyV0VBZzVsSEHSAXZBVV95cUxPaUtZVlVTZUo2YkxGTWQzZnhaRUtMeUxaN3RIUDc2T0ZUVm9SaHZJNjhxT2FNc3RKQ3VoRWQxQktwVmhKVWNEeUgtSHNQUjEwcnNrbno5ZU5hd2IwSlBNUUM3VURodUVCdDBvNmtjMldFQWc1bEhB?oc=5"
-    }
-  },
-  {
     "company": "Former Imperva executives raise $10 million Seed to secure A",
     "domain": "",
     "funding": {
@@ -2267,56 +2267,6 @@
       "amount": "",
       "date": "2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHE2RUlaRVdBaWdJSDU1YTlHUUdMZnZCVUFjUDVuU2dZNnI2M3Zob2dhYTVPNmZyZER0bDFXYXVKeXR0d203R3FKRDZpdEtERjluUGZ4TjhUay1kYjZIa3dNT09iNlFFRWlDZFBIOVI2aDl3MDFRX0Jxb3NnVEt1ZUo2RF8xdw?oc=5"
-    }
-  },
-  {
-    "company": "P3 State",
-    "domain": "p3state.ai",
-    "funding": {
-      "round": "",
-      "amount": "$9.5M",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaEY4bmtHeHlTTHdoUGpaN21nN2ZIUEE4eFN5NnpqRUxZMHprN1FXUlJpU1dMa3NzZlNHQm1rMGRseDlENGVoYmJwT0R2VmNIcG5laGg1Y29rOGd1UGNScmpScEt2WnAyVDBIRngyYUxGZGk2akk3ZHFJSHFsT19kSU5TZHAyb0NYU0NocmNueGZQODJza0dpZ0hfaWhiRC1mRU10VldPZHpTWkk?oc=5"
-    }
-  },
-  {
-    "company": "U.K. Startup Agon",
-    "domain": "agon.com",
-    "funding": {
-      "round": "",
-      "amount": "$70M",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONEswSktyb2ZNcTRCSGhHMnhPNF9mTHQ4RURGckRpLS1jdTB5SUJJWFR5WmZGV25JdjdIYTFqWDhsTDAta1hCa0x5SHlpX0xRN0hGa1EzTm1RSUtiZEpOeGtrQWxwSExmLXBiVmZoN3Noa3FlYXNCSlRVZzZSeHVFdXlhY2ZQbTJza1Z6UExBSTJwR1phc2UxTGhFVFlyZXFXZ2ZORlR5SUZVd0lhbDkySkxNMFVacVhmaXItRkttSlU4c3g5bzg2RVV4ay1iVTY5dEgtOWZ1cFpQaHRPLWEydFlB?oc=5"
-    }
-  },
-  {
-    "company": "invoiceQ",
-    "domain": null,
-    "funding": {
-      "round": "Series A",
-      "amount": "$5M",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWl9JcllndmMwcUd5SEZqaFRCREs2enJrWkJ3VDBMQ1NCYTZOcTkzOTVDUGswMXRLRC1TQ0VxSkNwTFVSVkNFSUFUQnRrTzE5VnJxaGVrRTQ3NS02Rllrdjg2ZXJRQ2ZzQjJ4TWxsRW11UWtRU1ZvSXFETjVqVmliLVNJZi1hV0FuejNDaERUd2RfeFp6UnY1dTlpR0p6YWozUzJySTliM1BCTXAwRm9mWTlZa003R1ZCcGc?oc=5"
-    }
-  },
-  {
-    "company": "Bharat Semi",
-    "domain": null,
-    "funding": {
-      "round": "Seed",
-      "amount": "$24M",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNktrTm9XU1NmQzg4Tk1yekR6T3ViRUszNW1xV21nQkZzeFE2X0lHNC13RVdUSWpmVWl6U253d0lCVDJHQ0NGM3pSZ0Q0ZnVpQ0Fsc21Sa2FaYzhxZnZvdE1oRlRaM0RFck55UFRtUGRxSEhyTFdJNkplQXA0MllCcg?oc=5"
-    }
-  },
-  {
-    "company": "Agon",
-    "domain": "agon.com",
-    "funding": {
-      "round": "Series A",
-      "amount": "$70M",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVkFjSVY4d1hsX2dWcUN6LTdVZG9BN3pFclZUaVZ3QnVScE12Ni0xb1NoNXNSblZ2VTJUa0RfTXRqd0thNTYwVWVrX0xaQnh5T2pCTFNGR1RGekxpS0tIZjE0UF9tSXByWkN0d3QzdlBOX0pmWDJ6c3B5NWJGMVRNT1BoZzlvYl9YaXVjQ2dhTC1GQQ?oc=5"
     }
   }
 ]
