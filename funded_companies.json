@@ -1,5 +1,45 @@
 [
   {
+    "company": "Mentiora",
+    "domain": "",
+    "funding": {
+      "round": "Seed",
+      "amount": "$13M",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JTURrYjRtTTkxa3M4amFuZThQOTE5WGpZbjVCdHRKUHdfTDkyUG9ST2hmaUgyRkFNN3lqcElTRkFQSjVMemFFeFgtT081SzN0R0tKR1o0UEM0RzVYSGRiaHRCcXhpQ05JSWdzN2dYSlg4djJVdGhqR2NR?oc=5"
+    }
+  },
+  {
+    "company": "Plaud",
+    "domain": "",
+    "funding": {
+      "round": "Series A",
+      "amount": "$73M",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YbmIydFkzZmROV2dENWRlTUxrT3Y3bUgzXzBGbnFseDFCS2pxSHNIWlZIaXBCLS1UUWl1bUlVd0VYV014QlVFOEU2Ulp2UjFvTWIw?oc=5"
+    }
+  },
+  {
+    "company": "haikuri",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$309,000",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3NaV216SHZCak5xNE1Ia2FPcWE3cDN0TWsza1JGRm13M0tzM0cybXBFanhNYlJlUnpoRG5iV2FEY1J2ellYZERwQkZmR1JzbzdqSmNFNFBIbnJZeFp5QWRxY2I4QjJFRVhSa1ctbExiYkdjbVhxdVhPMWpHVUlzYjVyeF9rVmpaZURBc2YwRk8wWGRRVmFHTEU5YzRTY05GN0UtUlNLYl9pWTFKa29pM2dDSQ?oc=5"
+    }
+  },
+  {
+    "company": "Friend CEO",
+    "domain": "",
+    "funding": {
+      "round": "",
+      "amount": "$999",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMC1WRDZybFpqcWRuWUtpamloTl9HTEZjR2ppV2otVjczVnlfYjVHVV9mcDRzMUtkWFhyNlkxWHF0enV4T05yeVJPN1FTU3ZwUVFlQkJ1RldDQ3NFMVJIS24waTk2UHZHY1puckNiUE1UYm5oSUl0ZDhETnZKRVFTRUllZHBsZUo4c2lXN2tYTEdCbUNGaGV5RENacXFwakVwcmh3RXRfNjcyaHU4OFRZRGpBZw?oc=5"
+    }
+  },
+  {
     "company": "Lyyli AI",
     "domain": "",
     "funding": {
@@ -2217,56 +2257,6 @@
       "amount": "$5.3M",
       "date": "2026-11-25",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWd3TWFReVVOQUxyU3VnTThUQkxyUjNIVUtWU0tPRm91bmdkVmVkV0NUUXdzcm1vNzY5UUFpVkN5Z2FDRnozVW5pRldnY1dDWDhBaWVoa1MxMkxqTkFDcTIycFBPYnlORDUzN1RDODU3blllaTU2dGtmQmZ1LW5nOV9qY2ZqSVB6X01xZ05aZEc0bjZ1S04wSTIxc1FmeENKcGxubUNkLXJfdU1DUnVqVVJ5WGJMT29tY29ZcXp1WER5OVRJVW1UTnkwdWVIaExRc1BjTmtPZGd0Zw?oc=5"
-    }
-  },
-  {
-    "company": "On the House",
-    "domain": null,
-    "funding": {
-      "round": "Series A",
-      "amount": "$5.5M",
-      "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzZMZmx4SWNybUFucmZKNFFYdWczT19SQzRleUsxMm12RUFGVmoxOUJSSEZUNGg3U3lPSm5qLXdjay1RT0xmeTJrbk5tcENZaFJKdUVCcFZHbWlpZXd0aERBckNEMlliY2xFdGRad0F2ZXF0cEpiVGRsV3lXcjdfM1pDUENFdnlnUy1zNkp3VVVGOEVJRm04SmRhR1NHV1oxalJJeWdseDY2QkN4NWlRam14RQ?oc=5"
-    }
-  },
-  {
-    "company": "Perry AI",
-    "domain": "useperry.com",
-    "funding": {
-      "round": "Seed",
-      "amount": "$2.2M",
-      "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWUFRSF82b0hKYl93Szhza0tKQXFHZ1B1dmVhdVpTNkhnZlR1WXV5R3VkeXA1d0UyWG9KZzVTbUV5SWhENEg0VjNqSFhyZDFKZGtJVXNITExpR2VpenNxVk03bWhodGplUEVZMGZKUjFmT0dYVTlCM011OXlWZ00yXzEzYkZtUUN1d1RfQnZYdVNGZ0ZlamlyRG53cXk5LWZ4c2k4ekZWQ3JrQTc4Tm41RzhkV0xFRnZSSGl4SDR4aW11MkZqbEHSAdMBQVVfeXFMUHFmMUdob3NvV2s1WmxycFFwRGhhd3NRdk5VWG9jYW9mQjNTTGhoZ09WYjRSNzBna25tREthdXdtLXdCbEhBN1FiMS13ZTZCUzQtY1FvQmYteHZudDBYTGVkMG1odmo2NGRKMEFWck9VUURaSVNIbHJWTDlFS1k4OWlqd1ZUY1k4QVprMzZUdWREVXlPc2loWkdTazA5eTdtWFZQbWVVUTRYUnltMlZVeWVyUWZqMUZqWGJjOVZadXk1Tm1hTXBvbnp0VW9TdWpKVEhwbw?oc=5"
-    }
-  },
-  {
-    "company": "Former Imperva executives raise $10 million Seed to secure A",
-    "domain": "",
-    "funding": {
-      "round": "Seed",
-      "amount": "$10M",
-      "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NN2lrYV9scDVySTdRMUZYNjR5UEJDbzdqWUQtZW02WDBXQmE3bUlFRkt6VGJSYjZockdEeVNFLWREaXlZQlI2dmp6SHdSeENKM1B4bGNQQmlsN0lROFFlVFdsekl0TFF2?oc=5"
-    }
-  },
-  {
-    "company": "Montr\u00e9al Startup",
-    "domain": "",
-    "funding": {
-      "round": "Seed",
-      "amount": "",
-      "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMjd4YU5pZTU3Q2tPUkFnZks0dW1lV1ZXS1haYnRvRERKWFlDU0xfdnd2TjR1MjFjQ25McXZROXZGYnduZzVCRTZoTkxrcEFWRjZWLVBtc1QyOTk0Rzg1cmRPc1RMSlo4WVR4U1FNRWZmbEJPUjVuOTZnUXhQX0QwbUF1ZXQ5ci1DM0hjZkQ2NA?oc=5"
-    }
-  },
-  {
-    "company": "Neem",
-    "domain": "neem.io",
-    "funding": {
-      "round": "Seed",
-      "amount": "",
-      "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHE2RUlaRVdBaWdJSDU1YTlHUUdMZnZCVUFjUDVuU2dZNnI2M3Zob2dhYTVPNmZyZER0bDFXYXVKeXR0d203R3FKRDZpdEtERjluUGZ4TjhUay1kYjZIa3dNT09iNlFFRWlDZFBIOVI2aDl3MDFRX0Jxb3NnVEt1ZUo2RF8xdw?oc=5"
     }
   }
 ]
