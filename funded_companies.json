@@ -1,5 +1,15 @@
 [
   {
+    "company": "Solid",
+    "domain": "solid.ai",
+    "funding": {
+      "round": "Seed",
+      "amount": "$6M",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDN2x5SFhLc3ZBYmZMT2w5NnFEaUVWcTNJMTAwaFdlOG5aOVhJMWlFSkVIVWwzbnN3ZXhNVUw4MDlLaTJveF85bXZOZFdKMHZTMEFic0cwZlJ4LVNEVkotakNQc21hVHZqeUUxVzdJOWV5MDA3RHc?oc=5"
+    }
+  },
+  {
     "company": "Mentiora",
     "domain": "",
     "funding": {
@@ -307,16 +317,6 @@
       "amount": "$4.5M",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeURfZHF1S2gxMGNJcWdsc0lRYTVrcDBERkc4WE1ZSldTQzRrSmx1LWlNWWhURTNocnhSNXhBTGk5bkVrcW96Mlp5SlM2TGZyU2JmRXAxRmdDVVJPUVdtWmxUNFNGX1RSRndfLVJJUTFZb0MwS0VTaWxSWnFSNWVHckNGVjVMN3VNMWNsMHJaRjN4dGtaenhIaEd5NElKVzl6MXpucXZkSQ?oc=5"
-    }
-  },
-  {
-    "company": "Solid",
-    "domain": "solid.ai",
-    "funding": {
-      "round": "Seed",
-      "amount": "$6M",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaV9IakRQX1JwWGY3Z1d2ZVRiV1FjU1J2N3JhNVF5OHppSkdWSXpyWlpQOWhlRWV1bkthMEVNZ09PQmd6UGZrTklHWkVvclpCRmJqaGd6OVFiYjV1bi14QnR3VmFqMkdXQlRGc1kwbUhjTTBEamZRb1AyQm1ZRkhzMi1tTHh5c1BDNnV3cTVXbXNBeWU3Yk1rbDhydFBaV2tnS1JMQVkwemt2TTAxdDVFczI0ZG0zRTVYQmxKZS0wVXV3VVlIUlQxLXM2cGxJS28?oc=5"
     }
   },
   {
@@ -2170,26 +2170,6 @@
     }
   },
   {
-    "company": "Ulys",
-    "domain": "ulysapp.com",
-    "funding": {
-      "round": "",
-      "amount": "$4M",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeGhmQkNqNVNFZWVkTW9ETUZsSFhwTzBaOWRwMGp4VU4tNlRaMEFzQVkxaUJHLTVqRzNkVlJnWHRNc0JDOVotcWpBenY1VkZaX01YbjhnbXVsTFUtUGxfbm1iM1RUUWtfdVlXTnZPSlpQRmd6U2cxbzczVi1Lck1iY3RLZ2JtcTB3YjBGcQ?oc=5"
-    }
-  },
-  {
-    "company": "Online estate planner Safewill",
-    "domain": "safewill.com",
-    "funding": {
-      "round": "Series C",
-      "amount": "$15M",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPekNNSkNSUXc2U3lVVGFKbkFncFNNTW95c3dBekNUZjdfQWdqZTIxajdXSHp5bnZjWHRscjloUGNPSUw1NGhlUmdicWZta09FQlg2ZS1KenlSNHpVenB6b2lmblRuZWpzcWlBLW13R2NlZmdOX05FeXFiVkx6eTZ5d2hBN25WYTJtR0tTTlJuWjMtcEZCNDB2dy1qWFNzS3FERDlB?oc=5"
-    }
-  },
-  {
     "company": "Cournot",
     "domain": "cournot.ai",
     "funding": {
@@ -2197,66 +2177,6 @@
       "amount": "$5M",
       "date": "2026-11-26",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXpDVjdkdUxyclp2QkIxT1lNQi15clI3a1Qydm13d3lKQUR4UXMtQ2F4UFlPYm41aG1FUnhzeGEta0VDNW0xZ2hncXA3S0tOY2NIRUZqQWVNdjk2Nmx0eEVfU0ZtcnFxWjJiMGQ4Qmc4V3JTM3FpVVNseDZZQ0YwRjZmY1h1RlMydFgwNzFUTnIxc0k?oc=5"
-    }
-  },
-  {
-    "company": "Zipher",
-    "domain": "zipher.cloud",
-    "funding": {
-      "round": "Seed",
-      "amount": "$53M",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGMxOWpSSzJEcmV5NmI2bVZ0Y0lpM1lma05rRmxMbFkxUDFXZzJORWJncEY0OWhQM1ZaeTdVY25fbzNwRk45b1BjcTdWcmtiM3NLbW8zT2xMVC1rRVZydW5nalZJNHBhVVloT2t1TXFCTS1lcjZxODlvZzE2blpBeUFfYmZheDhWVGREcmZXMTlKdXk0YjNUd3hZNkxmM01BbXJRXzlrQzM3M3JsM3dRVGhfTUk?oc=5"
-    }
-  },
-  {
-    "company": "Vero Security",
-    "domain": "verosecurity.com",
-    "funding": {
-      "round": "Seed",
-      "amount": "$11M",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXpNMEgyeWxJZTJmR1VYUFU1YWgySUFpY2JwcTZ4RWtYRW1XSVZjdUUtcnM4ZFBqNTViZTRMTVZHRmR1T2pYWkJqMEtYUzdtTVhqaHdLNk1OLWh6NGhVX0Zfc0lEbVhsTklKOTlLekp4T1pwMmlXTDc2Z3JJNmQxakQ1TzJEcEgtbG83WUctUGppajNUMXVLYlNabVdzUXJXVjRVcXQxRFM?oc=5"
-    }
-  },
-  {
-    "company": "Supertake",
-    "domain": "supertake.com",
-    "funding": {
-      "round": "Seed",
-      "amount": "$20M",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CZFB4aHBSUDk1RExQLVRxclFHUW5MbVNBRVJoQ0pmbWNkZ04wRVhCVTc1c20yMnRST3pBeU51dlpSSWpMY3pfZzF2bE5DaVZ0QTFBLTlHdUNYV2xnempkWWFZOFNzVURmWE1aVE9YSHliajZodDlONlBQT0p6UQ?oc=5"
-    }
-  },
-  {
-    "company": "Listener.com",
-    "domain": "listener.com",
-    "funding": {
-      "round": "Pre-seed",
-      "amount": "$500,000",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUEyaVM5RGxsX21kdURzVWszQzBCTzZIQlVGVmFUd1VKVkpvd1hmTGtyZE02M1p3Q3pfelVncFVja19NdjFVMVkySllaSnpUZUdUZmFHdGFGLXNEOGhsMmJTeVN2QTI3cDJNSXk2VEM5TXV2d3k2SlpwUFFmLTNNanlQT212TTg0THdnMkZpWnZFVU12bGVobG9MdWdCaDc3TElnM3JYd3Yyd1A4MjhlcURn?oc=5"
-    }
-  },
-  {
-    "company": "Collamo",
-    "domain": "collamo.com",
-    "funding": {
-      "round": "Pre-seed",
-      "amount": "$600K",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMUpaS3pqcXlwU1pXamd6eXlscFBibXU2TEw1SFhpZUpvQnUyUGlhLVJWX3ladURETHFfV0J1SXNwZGRXY2dQLTZ0N3NRWkdQS2JsSXpGTlE5bFhRVERVU09hODhzR1FOckg4US1Yb19ETG9NWC1naWRmbnhVZTN3aU5RdURrOHluUUR2RVlSdlhpRUZaQjVLUDE5Y0R0MHFZajBTU18tclRvNmF2b190dXFnRFJ5Y2pRLTlrNTJ4cVRBOEJ1UjBYOGliZVYwdEFtUTlzWmJfank3NjRBNmNyVTBVU1dUQdIB6wFBVV95cUxQX2Fia0xjNmxvTExiUVhaeWp4N0wzUk41Ym1MOWlNT3F6SnVhS2NvNW1NdHY3UEZBcUhKOFB2V0hIYTh3Zmx3UUx1cU9PZExBdVpfN3d1SFdvbGE0MlVTTk1qMWtrZ0xmcUExQWtnRjRHbm9fZ0R5WFd4eXE3Q1lkSFdYODA5NGNYbENDdkZwRGxFMjVyeHJvYWZpdlNkckJnb3lEdWpoS3NnS2dteVo3NHRmNUs5enp0T3Y5aFE0TENsemhocWJPUERFUVpUUWNQSWxNLVptZV9QenI2eF9kSlVJeENNLXRVbTU4?oc=5"
-    }
-  },
-  {
-    "company": "Maple",
-    "domain": "mapleworks.ai",
-    "funding": {
-      "round": "Seed",
-      "amount": "$5.3M",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWd3TWFReVVOQUxyU3VnTThUQkxyUjNIVUtWU0tPRm91bmdkVmVkV0NUUXdzcm1vNzY5UUFpVkN5Z2FDRnozVW5pRldnY1dDWDhBaWVoa1MxMkxqTkFDcTIycFBPYnlORDUzN1RDODU3blllaTU2dGtmQmZ1LW5nOV9qY2ZqSVB6X01xZ05aZEc0bjZ1S04wSTIxc1FmeENKcGxubUNkLXJfdU1DUnVqVVJ5WGJMT29tY29ZcXp1WER5OVRJVW1UTnkwdWVIaExRc1BjTmtPZGd0Zw?oc=5"
     }
   }
 ]
